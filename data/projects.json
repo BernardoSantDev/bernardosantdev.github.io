@@ -1,0 +1,468 @@
+[
+  {
+    "id": "01",
+    "featured": true,
+    "categories": [
+      "data",
+      "research"
+    ],
+    "art": "art-01",
+    "artLabel": "ACADEMIC RESEARCH",
+    "category": {
+      "pt": "Pesquisa científica",
+      "en": "Academic research"
+    },
+    "title": {
+      "pt": "Inteligência Artificial no ICH/UFJF",
+      "en": "Artificial Intelligence at ICH/UFJF"
+    },
+    "description": {
+      "pt": "Pesquisa de iniciação científica sobre o uso e as percepções da IA no Instituto de Ciências Humanas da UFJF. Tratamento de respostas, análise exploratória, indicadores e dashboards para apoiar discussões institucionais sobre o uso responsável da tecnologia.",
+      "en": "Undergraduate research on AI use and perceptions at UFJF’s Institute of Human Sciences. Data cleaning, exploratory analysis, indicators and dashboards to support institutional discussions on responsible AI use."
+    },
+    "deliverable": {
+      "pt": "Entregáveis: análises, gráficos e visualizações para a pesquisa.",
+      "en": "Deliverables: analyses, charts and research visualizations."
+    },
+    "technologies": [
+      {
+        "name": "Python",
+        "icon": "i-python"
+      },
+      {
+        "name": "Pandas",
+        "icon": "i-chart"
+      },
+      {
+        "name": "NumPy",
+        "icon": "i-chart"
+      },
+      {
+        "name": "Matplotlib",
+        "icon": "i-chart"
+      },
+      {
+        "name": "Jupyter Notebook",
+        "icon": "i-terminal"
+      },
+      {
+        "name": "Pillow (PIL)",
+        "icon": "i-code"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://github.com/BernardoSantDev/Analise-IA-ICH-UFJF",
+        "label": {
+          "pt": "Repositório",
+          "en": "Repository"
+        },
+        "icon": "i-github"
+      }
+    ]
+  },
+  {
+    "id": "02",
+    "featured": true,
+    "categories": [
+      "data",
+      "engineering"
+    ],
+    "art": "art-02",
+    "artLabel": "DATA ENGINEERING",
+    "category": {
+      "pt": "Engenharia de dados",
+      "en": "Data engineering"
+    },
+    "title": {
+      "pt": "EmpregosData",
+      "en": "EmpregosData"
+    },
+    "description": {
+      "pt": "Pipeline para centralizar oportunidades de emprego e estágio de múltiplas plataformas. Integração, limpeza, padronização e deduplicação de registros para construir uma base de dados unificada.",
+      "en": "A pipeline to consolidate job and internship opportunities from multiple platforms. Data integration, cleaning, standardization and deduplication to build a unified dataset."
+    },
+    "deliverable": {
+      "pt": "Em andamento: evolução do pipeline e preparação para análises do mercado de trabalho.",
+      "en": "In progress: pipeline development and preparation for labor market analysis."
+    },
+    "status": {
+      "pt": "Em desenvolvimento",
+      "en": "In development"
+    },
+    "technologies": [
+      {
+        "name": "Python",
+        "icon": "i-python"
+      },
+      {
+        "name": "Pandas",
+        "icon": "i-chart"
+      },
+      {
+        "name": "BeautifulSoup"
+      },
+      {
+        "name": "Requests"
+      },
+      {
+        "name": "Regex",
+        "icon": "i-code"
+      },
+      {
+        "name": "ETL",
+        "icon": "i-workflow"
+      },
+      {
+        "name": "Fuzzy Matching"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://github.com/BernardoSantDev/ProjetoEmpregosData",
+        "label": {
+          "pt": "Repositório",
+          "en": "Repository"
+        },
+        "icon": "i-github"
+      }
+    ]
+  },
+  {
+    "id": "03",
+    "featured": true,
+    "categories": [
+      "data"
+    ],
+    "art": "art-03",
+    "artLabel": "SPORTS ANALYTICS",
+    "category": {
+      "pt": "Sports Analytics",
+      "en": "Sports analytics"
+    },
+    "title": {
+      "pt": "NBA Player Props Analyzer",
+      "en": "NBA Player Props Analyzer"
+    },
+    "description": {
+      "pt": "Aplicação interativa de análise de desempenho individual de jogadores da NBA, com dados da API da liga. Pipeline de coleta, tratamento, engenharia de atributos e visualização de tendências estatísticas.",
+      "en": "Interactive application for analyzing individual NBA player performance using league API data. A pipeline covering collection, cleaning, feature engineering and statistical trend visualization."
+    },
+    "deliverable": {
+      "pt": "Entregável: aplicação interativa de análise estatística.",
+      "en": "Deliverable: interactive statistical analysis application."
+    },
+    "technologies": [
+      {
+        "name": "Python",
+        "icon": "i-python"
+      },
+      {
+        "name": "Pandas",
+        "icon": "i-chart"
+      },
+      {
+        "name": "Streamlit",
+        "icon": "i-dashboard"
+      },
+      {
+        "name": "Matplotlib",
+        "icon": "i-chart"
+      },
+      {
+        "name": "NBA API"
+      },
+      {
+        "name": "Requests"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://github.com/BernardoSantDev/AnaliseEsportivaNBA",
+        "label": {
+          "pt": "Repositório",
+          "en": "Repository"
+        },
+        "icon": "i-github"
+      },
+      {
+        "url": "https://nba-props-analyzer-app.streamlit.app/",
+        "label": {
+          "pt": "Demonstração",
+          "en": "Live demo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "04",
+    "featured": true,
+    "categories": [
+      "data",
+      "ai"
+    ],
+    "art": "art-04",
+    "artLabel": "DATA ANALYTICS · AI",
+    "category": {
+      "pt": "Análise de dados · IA",
+      "en": "Data analytics · AI"
+    },
+    "title": {
+      "pt": "Analisador Financeiro com IA",
+      "en": "AI Financial Analyzer"
+    },
+    "description": {
+      "pt": "Aplicação que transforma registros financeiros textuais em dados estruturados. Extração com expressões regulares, cálculo de indicadores, gráficos e geração de relatórios com IA.",
+      "en": "Application that transforms textual financial records into structured data. Regex-based extraction, indicator calculation, charts and AI-generated reports."
+    },
+    "deliverable": {
+      "pt": "Entregável: painel de receitas, despesas e saldo com análises assistidas por IA.",
+      "en": "Deliverable: income, expenses and balance dashboard with AI-assisted analysis."
+    },
+    "technologies": [
+      {
+        "name": "Python",
+        "icon": "i-python"
+      },
+      {
+        "name": "Pandas",
+        "icon": "i-chart"
+      },
+      {
+        "name": "Streamlit",
+        "icon": "i-dashboard"
+      },
+      {
+        "name": "Matplotlib",
+        "icon": "i-chart"
+      },
+      {
+        "name": "Regex",
+        "icon": "i-code"
+      },
+      {
+        "name": "OpenAI API",
+        "icon": "i-brain"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://github.com/BernardoSantDev/Aplicativo-Financeiro",
+        "label": {
+          "pt": "Repositório",
+          "en": "Repository"
+        },
+        "icon": "i-github"
+      },
+      {
+        "url": "https://gestao-financeira-app.streamlit.app/",
+        "label": {
+          "pt": "Demonstração",
+          "en": "Live demo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "05",
+    "featured": false,
+    "categories": [
+      "ai",
+      "software"
+    ],
+    "art": "art-05",
+    "artLabel": "APPLIED AI · AUTOMATION",
+    "category": {
+      "pt": "IA aplicada · Automação",
+      "en": "Applied AI · Automation"
+    },
+    "title": {
+      "pt": "VideoMaker",
+      "en": "VideoMaker"
+    },
+    "description": {
+      "pt": "Sistema modular de produção audiovisual automatizada, da coleta de informações e extração de palavras-chave à busca de imagens, renderização e publicação via API.",
+      "en": "Modular automated video production system, from information collection and keyword extraction to image search, rendering and publishing via API."
+    },
+    "deliverable": {
+      "pt": "Entregável: pipeline de geração de vídeos e demonstração.",
+      "en": "Deliverable: video generation pipeline and demonstration."
+    },
+    "technologies": [
+      {
+        "name": "JavaScript",
+        "icon": "i-code"
+      },
+      {
+        "name": "Node.js",
+        "icon": "i-terminal"
+      },
+      {
+        "name": "IBM Watson",
+        "icon": "i-brain"
+      },
+      {
+        "name": "NLP"
+      },
+      {
+        "name": "FFmpeg",
+        "icon": "i-code"
+      },
+      {
+        "name": "REST APIs",
+        "icon": "i-workflow"
+      },
+      {
+        "name": "OAuth 2.0"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://github.com/BernardoSantDev/VideoMaker",
+        "label": {
+          "pt": "Repositório",
+          "en": "Repository"
+        },
+        "icon": "i-github"
+      },
+      {
+        "url": "https://youtu.be/69XNmRz-Gbs",
+        "label": {
+          "pt": "Ver vídeo",
+          "en": "Watch video"
+        }
+      }
+    ]
+  },
+  {
+    "id": "06",
+    "featured": false,
+    "categories": [
+      "ai",
+      "software"
+    ],
+    "art": "art-06",
+    "artLabel": "GENERATIVE AI",
+    "category": {
+      "pt": "IA generativa",
+      "en": "Generative AI"
+    },
+    "title": {
+      "pt": "Gerador de Imagens com IA",
+      "en": "AI Image Generator"
+    },
+    "description": {
+      "pt": "Aplicação web em Streamlit que integra a API da OpenAI para gerar imagens a partir de texto, processar os resultados em memória e disponibilizar o download em PNG.",
+      "en": "Streamlit web application integrating the OpenAI API to generate images from text, process results in memory and provide PNG downloads."
+    },
+    "deliverable": {
+      "pt": "Entregável: interface de geração e download de imagens.",
+      "en": "Deliverable: image generation and download interface."
+    },
+    "technologies": [
+      {
+        "name": "Python",
+        "icon": "i-python"
+      },
+      {
+        "name": "Streamlit",
+        "icon": "i-dashboard"
+      },
+      {
+        "name": "OpenAI API",
+        "icon": "i-brain"
+      },
+      {
+        "name": "Requests"
+      },
+      {
+        "name": "Pillow (PIL)",
+        "icon": "i-code"
+      },
+      {
+        "name": "BytesIO"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://github.com/BernardoSantDev/Gerador-de-Imagem",
+        "label": {
+          "pt": "Repositório",
+          "en": "Repository"
+        },
+        "icon": "i-github"
+      },
+      {
+        "url": "https://gerador-de-imagem.streamlit.app/",
+        "label": {
+          "pt": "Demonstração",
+          "en": "Live demo"
+        }
+      }
+    ]
+  },
+  {
+    "id": "07",
+    "featured": false,
+    "categories": [
+      "software"
+    ],
+    "art": "art-07",
+    "artLabel": "SOFTWARE DEVELOPMENT",
+    "category": {
+      "pt": "Desenvolvimento de software",
+      "en": "Software development"
+    },
+    "title": {
+      "pt": "Lightbot",
+      "en": "Lightbot"
+    },
+    "description": {
+      "pt": "Jogo educacional inspirado no Lightbot, com desafios de lógica de programação por meio de sequências de comandos e procedimentos. Projeto acadêmico colaborativo com Luanderson Silva Guilherme, na UFJF.",
+      "en": "Educational game inspired by Lightbot, with programming logic challenges using command sequences and procedures. Academic team project with Luanderson Silva Guilherme at UFJF."
+    },
+    "deliverable": {
+      "pt": "Entregável: jogo interativo executado no navegador.",
+      "en": "Deliverable: interactive browser-based game."
+    },
+    "technologies": [
+      {
+        "name": "HTML5",
+        "icon": "i-code"
+      },
+      {
+        "name": "CSS3",
+        "icon": "i-code"
+      },
+      {
+        "name": "JavaScript",
+        "icon": "i-code"
+      },
+      {
+        "name": "Git",
+        "icon": "i-code"
+      },
+      {
+        "name": "GitHub Pages",
+        "icon": "i-github"
+      }
+    ],
+    "links": [
+      {
+        "url": "https://github.com/BernardoSantDev/TrabalhoLightBot",
+        "label": {
+          "pt": "Repositório",
+          "en": "Repository"
+        },
+        "icon": "i-github"
+      },
+      {
+        "url": "https://bernardosantdev.github.io/TrabalhoLightBot/",
+        "label": {
+          "pt": "Jogar",
+          "en": "Play game"
+        }
+      }
+    ]
+  }
+]

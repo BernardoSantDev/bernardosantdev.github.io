@@ -1,0 +1,61 @@
+/* Apresentação pessoal e pilares profissionais */
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1.45fr 1fr;
+    gap: 65px;
+    margin-left: 86px;
+}
+
+.about-copy p {
+    font-size: 15px;
+    line-height: 1.85;
+    margin-bottom: 14px;
+}
+
+.about-copy p:first-child {
+    font-size: 18px;
+    line-height: 1.65;
+    color: var(--text);
+    letter-spacing: -.015em;
+}
+
+.about-copy p:last-child {
+    margin-bottom: 0;
+}
+
+.about-side {
+    border-top: 1px solid var(--line);
+    padding-top: 15px;
+}
+
+.side-label {
+    text-transform: uppercase;
+    color: var(--subtle);
+    margin-bottom: 9px;
+}
+
+.focus-row {
+    display: flex;
+    gap: 13px;
+    align-items: flex-start;
+    padding: 18px 0;
+    border-bottom: 1px solid var(--line);
+}
+
+.focus-row>.icon {
+    width: 20px;
+    height: 20px;
+    color: var(--muted);
+    margin-top: 1px;
+}
+
+.focus-row h3 {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.focus-row p {
+    font-size: 12px;
+    margin-top: 4px;
+}

@@ -1,0 +1,131 @@
+/* Cabeçalho e navegação */
+
+.site-header {
+    position: fixed;
+    z-index: 20;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: var(--nav-h);
+    background: var(--header);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid var(--line);
+}
+
+.header-inner {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    flex: none;
+}
+
+.brand-mark {
+    display: inline-block;
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -.09em;
+    line-height: 1;
+    color: var(--text);
+}
+
+.brand-mark span {
+    color: var(--subtle);
+}
+
+.brand-text {
+    font: 600 9px/1.2 var(--mono);
+    letter-spacing: .03em;
+    color: var(--muted);
+}
+
+.nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(13px,2vw,28px);
+}
+
+.nav a {
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--muted);
+    padding: 27px 0 24px;
+    position: relative;
+    white-space: nowrap;
+}
+
+.nav a:hover,.nav a[aria-current=location] {
+    color: var(--text);
+}
+
+.nav a[aria-current=location]::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    height: 1px;
+    background: var(--text);
+    left: 0;
+    right: 0;
+}
+
+.header-tools {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex: none;
+}
+
+.language-switch {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font: 500 11px var(--mono);
+    color: var(--subtle);
+}
+
+.language-switch button {
+    border: 0;
+    background: none;
+    color: var(--subtle);
+    padding: 7px 3px;
+}
+
+.language-switch button[aria-pressed=true] {
+    color: var(--text);
+    font-weight: 700;
+}
+
+.theme-toggle .moon-icon,:root[data-theme=light] .theme-toggle .sun-icon {
+    display: none;
+}
+
+:root[data-theme=light] .theme-toggle .moon-icon {
+    display: block;
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-toggle .menu-close {
+    display: none;
+}
+
+.menu-toggle[aria-expanded=true] .menu-close {
+    display: block;
+}
+
+.menu-toggle[aria-expanded=true] .menu-open {
+    display: none;
+}
+
+main {
+    padding-top: var(--nav-h);
+}

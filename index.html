@@ -1,7 +1,5 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR" data-theme="dark">
-
 <head>
     <!-- Configurações básicas -->
     <meta charset="UTF-8">
@@ -23,825 +21,327 @@
     <!-- Importação das fontes do Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
     <!-- Importação da folha de estilos CSS -->
     <link rel="stylesheet" href="css/style.css">
 
     <!-- Importação do arquivo JavaScript -->
-    <script defer src="js/script.js"></script>
+    <script type="module" src="js/script.js"></script>
 </head>
-
 <body>
-
-    <!-- Ícones SVG reutilizáveis -->
-    <svg xmlns="http://www.w3.org/2000/svg" class="svg-defs" aria-hidden="true">
-
-        <!-- Ícone de sol -->
-        <symbol id="i-sun" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <circle cx="12" cy="12" r="4"/>
-            <path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/>
-        </symbol>
-
-        <!-- Ícone de lua -->
-        <symbol id="i-moon" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <path d="M20.8 14.3A9 9 0 0 1 9.7 3.2a9 9 0 1 0 11.1 11.1Z"/>
-        </symbol>
-
-        <!-- Ícone do menu para dispositivos móveis -->
-        <symbol id="i-menu" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <path d="M4 6h16M4 12h16M4 18h16"/>
-        </symbol>
-
-        <!-- Ícone para fechar o menu -->
-        <symbol id="i-close" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <path d="m6 6 12 12M18 6 6 18"/>
-        </symbol>
-
-        <!-- Ícone de seta diagonal -->
-        <symbol id="i-arrow" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <path d="M7 17 17 7M7 7h10v10"/>
-        </symbol>
-
-        <!-- Ícone de download -->
-        <symbol id="i-download" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>
-        </symbol>
-
-        <!-- Ícone do GitHub -->
-        <symbol id="i-github" viewBox="0 0 24 24">
-
-            <path fill="currentColor" stroke="none" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.7 10.7 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.11 2.98.73.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.15 5.55.41.36.77 1.04.77 2.1v3.12c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"/>
-        </symbol>
-
-        <!-- Ícone do LinkedIn -->
-        <symbol id="i-linkedin" viewBox="0 0 24 24">
-
-            <path fill="currentColor" stroke="none" d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8 19H5V9h3ZM6.5 7.75a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-5.5c0-3.3-3-3-3 0V19h-3V9h3v1.5c1.4-2.6 6-2.6 6 2.5Z"/>
-        </symbol>
-
-        <!-- Ícone de e-mail -->
-        <symbol id="i-mail" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <rect x="3" y="5" width="18" height="14" rx="2"/>
-            <path d="m3 7 9 6 9-6"/>
-        </symbol>
-
-        <!-- Ícone de localização -->
-        <symbol id="i-pin" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"/>
-            <circle cx="12" cy="10" r="2.5"/>
-        </symbol>
-
-        <!-- Ícone de seta para baixo -->
-        <symbol id="i-down" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <path d="M12 4v15m-6-6 6 6 6-6"/>
-        </symbol>
-
-        <!-- Ícone de gráfico de dados -->
-        <symbol id="i-chart" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <path d="M3 3v18h18M7 16v-4m5 4V7m5 9v-7"/>
-        </symbol>
-
-        <!-- Ícone de inteligência artificial -->
-        <symbol id="i-brain" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <path d="M12 5a3 3 0 0 0-5-2
-                     4 4 0 0 0-4 5
-                     4 4 0 0 0 0 7
-                     4 4 0 0 0 4 5
-                     3 3 0 0 0 5-2
-                     m0-13a3 3 0 0 1 5-2
-                     4 4 0 0 1 4 5
-                     4 4 0 0 1 0 7
-                     4 4 0 0 1-4 5
-                     3 3 0 0 1-5-2
-                     V5m-5 3h2m6 0h2M7 16h2m6 0h2"/>
-        </symbol>
-
-        <!-- Ícone de pessoas e liderança -->
-        <symbol id="i-users" viewBox="0 0 24 24"
-                fill="none" stroke="currentColor"
-                stroke-width="1.65" stroke-linecap="round"
-                stroke-linejoin="round">
-
-            <circle cx="9" cy="8" r="3"/>
-
-            <path d="M2 21v-3a7 7 0 0 1 14 0v3
-                     m0-16a3 3 0 0 1 0 6
-                     m2 3a6 6 0 0 1 4 6"/>
-        </symbol>
-
-    </svg>
-
     <!-- Link de acessibilidade para o conteúdo principal -->
-    <a class="skip-link" href="#main">
-        Ir para o conteúdo
-    </a>
+    <a class="skip-link" href="#main">Ir para o conteúdo</a>
 
     <!-- Menu de navegação -->
     <header class="site-header">
-
         <div class="shell header-inner">
-
             <!-- Identidade visual -->
             <a href="#inicio" class="brand" aria-label="Bernardo Sant' Ana">
-
-                <span class="brand-mark">
-                    BS<span>.</span>
-                </span>
-
-                <span class="brand-text">
-                    BERNARDO<br>
-                    SANT' ANA
-                </span>
-
+                <span class="brand-mark">BS<span>.</span></span>
+                <span class="brand-text">BERNARDO<br>SANT' ANA</span>
             </a>
 
             <!-- Links de navegação -->
-            <nav class="nav"
-                 id="navigation"
-                 aria-label="Navegação principal"
-                 data-label-en="Main navigation">
-
-                <a href="#sobre">
-                    <span data-en="About">Sobre</span>
-                </a>
-
-                <a href="#projetos">
-                    <span data-en="Projects">Projetos</span>
-                </a>
-
-                <a href="#experiencias">
-                    <span data-en="Experience">Experiências</span>
-                </a>
-
-                <a href="#formacao">
-                    <span data-en="Education">Formação</span>
-                </a>
-
-                <a href="#skills">
-                    <span data-en="Skills">Skills</span>
-                </a>
-
-                <a href="#contato">
-                    <span data-en="Contact">Contato</span>
-                </a>
-
+            <nav class="nav" id="navigation" aria-label="Navegação principal" data-i18n-label="header.main-navigation">
+                <a href="#sobre"><span data-i18n="header.about">Sobre</span></a>
+                <a href="#projetos"><span data-i18n="header.projects">Projetos</span></a>
+                <a href="#experiencias"><span data-i18n="header.experience">Experiências</span></a>
+                <a href="#formacao"><span data-i18n="header.education">Formação</span></a>
+                <a href="#skills"><span data-i18n="header.skills">Skills</span></a>
+                <a href="#contato"><span data-i18n="header.contact">Contato</span></a>
             </nav>
 
             <!-- Controles do cabeçalho -->
             <div class="header-tools">
-
                 <!-- Seletor de idioma -->
-                <div class="language-switch"
-                     role="group"
-                     aria-label="Idioma"
-                     data-label-en="Language">
-
-                    <button type="button"
-                            data-language="pt"
-                            aria-pressed="true"
-                            title="Português">
-                        PT
-                    </button>
-
+                <div class="language-switch" role="group" aria-label="Idioma" data-i18n-label="header.language">
+                    <button type="button" data-language="pt" aria-pressed="true" title="Português">PT</button>
                     <span>/</span>
-
-                    <button type="button"
-                            data-language="en"
-                            aria-pressed="false"
-                            title="English">
-                        EN
-                    </button>
-
+                    <button type="button" data-language="en" aria-pressed="false" title="English">EN</button>
                 </div>
 
                 <!-- Botão de alternância de tema -->
-                <button type="button"
-                        class="icon-button theme-toggle"
-                        id="theme-toggle"
-                        aria-label="Alternar tema"
-                        data-label-en="Toggle theme"
-                        title="Alternar tema">
-
-                    <svg class="icon sun-icon"
-                         aria-hidden="true"
-                         focusable="false">
-                        <use href="#i-sun"></use>
+                <button type="button" class="icon-button theme-toggle" id="theme-toggle"
+                        aria-label="Alternar tema" data-i18n-label="header.toggle-theme" title="Alternar tema">
+                    <svg class="icon sun-icon" aria-hidden="true" focusable="false">
+                        <use href="assets/icons/sprite.svg#i-sun"></use>
                     </svg>
-
-                    <svg class="icon moon-icon"
-                         aria-hidden="true"
-                         focusable="false">
-                        <use href="#i-moon"></use>
+                    <svg class="icon moon-icon" aria-hidden="true" focusable="false">
+                        <use href="assets/icons/sprite.svg#i-moon"></use>
                     </svg>
-
                 </button>
 
                 <!-- Botão do menu para dispositivos móveis -->
-                <button type="button"
-                        class="icon-button menu-toggle"
-                        id="menu-toggle"
-                        aria-label="Abrir menu"
-                        data-label-en="Open menu"
-                        aria-expanded="false"
-                        aria-controls="navigation">
-
-                    <svg class="icon menu-open"
-                         aria-hidden="true"
-                         focusable="false">
-                        <use href="#i-menu"></use>
+                <button type="button" class="icon-button menu-toggle" id="menu-toggle"
+                        aria-label="Abrir menu" data-i18n-label="header.open-menu"
+                        aria-expanded="false" aria-controls="navigation">
+                    <svg class="icon menu-open" aria-hidden="true" focusable="false">
+                        <use href="assets/icons/sprite.svg#i-menu"></use>
                     </svg>
-
-                    <svg class="icon menu-close"
-                         aria-hidden="true"
-                         focusable="false">
-                        <use href="#i-close"></use>
+                    <svg class="icon menu-close" aria-hidden="true" focusable="false">
+                        <use href="assets/icons/sprite.svg#i-close"></use>
                     </svg>
-
                 </button>
-
             </div>
-
         </div>
-
     </header>
 
     <!-- Conteúdo principal -->
     <main id="main">
-
         <!-- Página inicial -->
         <section id="inicio" class="hero shell">
-
             <!-- Apresentação profissional -->
             <div class="hero-copy">
-
                 <!-- Área de atuação -->
                 <div class="eyebrow hero-eyebrow">
-
                     <span class="tiny-square"></span>
-
                     DATA SCIENCE &amp; ANALYTICS
-
                     <span class="eyebrow-line"></span>
-
                 </div>
 
                 <!-- Nome principal -->
-                <h1>
-                    Bernardo<br>
-                    Sant' Ana<span class="hero-period">.</span>
-                </h1>
+                <h1>Bernardo<br>Sant' Ana<span class="hero-period">.</span></h1>
 
                 <!-- Frase de apresentação -->
-                <p class="hero-tagline"
-                   data-en="Turning data into knowledge and solutions.">
-
+                <p class="hero-tagline" data-i18n="inicio.turning-data-into-knowledge-and-soluti">
                     Transformando dados em conhecimento e soluções.
-
                 </p>
 
                 <!-- Descrição profissional -->
-                <p class="hero-description"
-                   data-en="Computer Science and Exact Sciences student at UFJF, focused on data, Machine Learning and Artificial Intelligence.">
-
-                    Estudante de Ciência da Computação e Ciências Exatas na UFJF,
-                    com foco em dados, Machine Learning e Inteligência Artificial.
-
+                <p class="hero-description" data-i18n="inicio.computer-science-and-exact-sciences-st">
+                    Estudante de Ciência da Computação e Ciências Exatas na UFJF, com foco em dados, Machine Learning e Inteligência Artificial.
                 </p>
 
                 <!-- Botões de ação -->
                 <div class="hero-actions">
-
                     <!-- Botão para visualizar os projetos -->
                     <a class="button button-solid" href="#projetos">
-
-                        <span data-en="Explore projects">
-                            Explorar projetos
-                        </span>
-
-                        <svg class="icon"
-                             aria-hidden="true"
-                             focusable="false">
-
-                            <use href="#i-arrow"></use>
-
-                        </svg>
-
+                        <span data-i18n="inicio.explore-projects">Explorar projetos</span>
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-arrow"></use></svg>
                     </a>
 
-                    <!-- Botão para baixar o currículo -->
-                    <a class="button button-outline cv-download"
-                       href="assets/curriculo.pdf"
-                       download="CURRICULOBERNARDOSANTANA.pdf">
-
-                        <svg class="icon"
-                             aria-hidden="true"
-                             focusable="false">
-
-                            <use href="#i-download"></use>
-
-                        </svg>
-
-                        <span data-en="Download résumé">
-                            Baixar currículo
-                        </span>
-
+                    <!-- Botão para baixar o currículo (arquivo será adicionado na etapa 14) -->
+                    <a class="button button-outline cv-download" href="assets/curriculo.pdf" download="CURRICULOBERNARDOSANTANA.pdf">
+                        <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-download"></use></svg>
+                        <span data-i18n="inicio.download-r-sum">Baixar currículo</span>
                     </a>
-
                 </div>
 
                 <!-- Links das redes sociais -->
                 <div class="hero-socials">
-
                     <!-- GitHub -->
-                    <a class="social-link"
-                       href="https://github.com/BernardoSantDev"
-                       target="_blank"
-                       rel="noopener noreferrer">
-
-                        <svg class="icon" aria-hidden="true">
-                            <use href="#i-github"></use>
-                        </svg>
-
+                    <a class="social-link" href="https://github.com/BernardoSantDev" target="_blank" rel="noopener noreferrer">
+                        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg>
                         GitHub
-
-                        <svg class="icon" aria-hidden="true">
-                            <use href="#i-arrow"></use>
-                        </svg>
-
+                        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow"></use></svg>
                     </a>
 
                     <!-- LinkedIn -->
-                    <a class="social-link"
-                       href="https://www.linkedin.com/in/bernardossantana/"
-                       target="_blank"
-                       rel="noopener noreferrer">
-
-                        <svg class="icon" aria-hidden="true">
-                            <use href="#i-linkedin"></use>
-                        </svg>
-
+                    <a class="social-link" href="https://www.linkedin.com/in/bernardossantana/" target="_blank" rel="noopener noreferrer">
+                        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-linkedin"></use></svg>
                         LinkedIn
-
-                        <svg class="icon" aria-hidden="true">
-                            <use href="#i-arrow"></use>
-                        </svg>
-
+                        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow"></use></svg>
                     </a>
 
                     <!-- E-mail -->
-                    <a class="social-link"
-                       href="mailto:bernardossjf@gmail.com">
-
-                        <svg class="icon" aria-hidden="true">
-                            <use href="#i-mail"></use>
-                        </svg>
-
-                        <span data-en="Email">E-mail</span>
-
-                        <svg class="icon" aria-hidden="true">
-                            <use href="#i-arrow"></use>
-                        </svg>
-
+                    <a class="social-link" href="mailto:bernardossjf@gmail.com">
+                        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"></use></svg>
+                        <span data-i18n="inicio.email">E-mail</span>
+                        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow"></use></svg>
                     </a>
-
                 </div>
-
             </div>
 
             <!-- Painel visual das áreas de interesse -->
-            <aside class="hero-visual"
-                   aria-label="Áreas de interesse"
-                   data-label-en="Areas of interest">
-
+            <aside class="hero-visual" aria-label="Áreas de interesse" data-i18n-label="inicio.areas-of-interest">
                 <!-- Cabeçalho do painel -->
                 <div class="hero-visual-top">
-
                     <span>BS / 2026</span>
                     <span class="visual-cross">+</span>
-
                 </div>
 
                 <!-- Ilustração geométrica em perspectiva -->
                 <div class="hero-grid-art" aria-hidden="true">
-
-                    <svg viewBox="0 0 340 240" fill="none">
-
-                        <!-- Camadas geométricas -->
-                        <g stroke="currentColor" stroke-width="1">
-
-                            <!-- Primeira camada -->
-                            <path d="M30 40 170 8 310 40 170 72Z"
-                                  opacity=".9"/>
-
-                            <path d="M30 40v48l140 32 140-32V40M170 72v48"
-                                  opacity=".6"/>
-
-                            <!-- Segunda camada -->
-                            <path d="M30 96 170 64 310 96 170 128Z"
-                                  opacity=".7"/>
-
-                            <path d="M30 96v48l140 32 140-32V96M170 128v48"
-                                  opacity=".5"/>
-
-                            <!-- Terceira camada -->
-                            <path d="M30 152 170 120 310 152 170 184Z"
-                                  opacity=".55"/>
-
-                            <path d="M30 152v48l140 32 140-32v-48M170 184v48"
-                                  opacity=".35"/>
-
-                            <!-- Linhas internas das camadas -->
-                            <path d="M100 24 240 56M100 56 240 24
-                                     M100 80 240 112M100 112 240 80
-                                     M100 136 240 168M100 168 240 136"
-                                  opacity=".15"
-                                  stroke-dasharray="3 4"/>
-
-                            <!-- Eixo central -->
-                            <path d="M170 8v224"
-                                  stroke-dasharray="2 5"
-                                  opacity=".25"/>
-
-                        </g>
-
-                        <!-- Pontos de destaque -->
-                        <g fill="currentColor">
-
-                            <circle cx="170" cy="8" r="4"/>
-                            <circle cx="30" cy="96" r="3"/>
-                            <circle cx="310" cy="152" r="3"/>
-                            <circle cx="170" cy="232" r="3"/>
-
-                        </g>
-
-                        <!-- Elementos decorativos -->
-                        <g stroke="currentColor" opacity=".4">
-
-                            <path d="M6 40h12M12 34v12
-                                     M322 200h12M328 194v12"/>
-
-                        </g>
-
-                    </svg>
-
+                    <svg viewBox="0 0 340 240" fill="none"><use href="assets/images/illustrations.svg#hero-art"></use></svg>
                 </div>
 
                 <!-- Áreas de interesse -->
                 <div class="visual-disciplines">
-
                     <div>
                         <span class="mono">01</span>
                         <span>Data Science</span>
                         <span class="visual-dot"></span>
                     </div>
-
                     <div>
                         <span class="mono">02</span>
                         <span>Data Analytics</span>
                         <span class="visual-dot"></span>
                     </div>
-
                     <div>
                         <span class="mono">03</span>
                         <span>Machine Learning</span>
                         <span class="visual-dot"></span>
                     </div>
-
                     <div>
                         <span class="mono">04</span>
                         <span>Artificial Intelligence</span>
                         <span class="visual-dot"></span>
                     </div>
-
                 </div>
 
                 <!-- Localização -->
                 <div class="hero-visual-bottom">
-
-                    <svg class="icon" aria-hidden="true">
-                        <use href="#i-pin"></use>
-                    </svg>
-
-                    <span>
-                        Juiz de Fora, MG ·
-                        <span data-en="Brazil">Brasil</span>
-                    </span>
-
+                    <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-pin"></use></svg>
+                    <span>Juiz de Fora, MG · <span data-i18n="inicio.brazil">Brasil</span></span>
                 </div>
-
             </aside>
 
             <!-- Rodapé da apresentação principal -->
             <div class="hero-footer">
-
                 <!-- Indicador de rolagem -->
                 <a href="#sobre" class="scroll-cue">
-
-                    <svg class="icon" aria-hidden="true">
-                        <use href="#i-down"></use>
-                    </svg>
-
-                    <span data-en="Scroll to explore">
-                        Role para explorar
-                    </span>
-
+                    <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-down"></use></svg>
+                    <span data-i18n="inicio.scroll-to-explore">Role para explorar</span>
                 </a>
-
                 <span class="mono">PORTFOLIO / 2026</span>
-
             </div>
-
         </section>
 
         <!-- Indicadores da trajetória profissional -->
         <div class="facts-band">
-
             <div class="shell facts-inner">
-
                 <!-- Quantidade de projetos -->
                 <div>
-
                     <strong>07</strong>
-
-                    <span data-en="Selected projects">
-                        Projetos selecionados
-                    </span>
-
+                    <span data-i18n="indicators.selected-projects">Projetos selecionados</span>
                 </div>
-
                 <!-- Formação acadêmica -->
                 <div>
-
                     <strong>02</strong>
-
-                    <span data-en="Degrees in progress">
-                        Graduações em andamento
-                    </span>
-
+                    <span data-i18n="indicators.degrees-in-progress">Graduações em andamento</span>
                 </div>
-
                 <!-- Carga horária dos cursos -->
                 <div>
-
-                    <strong data-en="239.5h">239,5h</strong>
-
-                    <span data-en="Additional training">
-                        Formação complementar
-                    </span>
-
+                    <strong data-i18n="indicators.239-5h">239,5h</strong>
+                    <span data-i18n="indicators.additional-training">Formação complementar</span>
                 </div>
-
                 <!-- Experiências -->
                 <div>
-
                     <strong>04</strong>
-
-                    <span data-en="Experience roles">
-                        Experiências
-                    </span>
-
+                    <span data-i18n="indicators.experience-roles">Experiências</span>
                 </div>
-
             </div>
-
         </div>
 
         <!-- Sobre mim -->
-        <section id="sobre" class="shell section">
-
-            <!-- Cabeçalho da seção -->
+        <section class="shell section" id="sobre">
             <div class="section-heading">
-
-                <!-- Numeração da seção -->
                 <div class="section-index">
-
                     <span>01</span>
                     <span class="index-line"></span>
-
                 </div>
-
-                <!-- Título e subtítulo -->
                 <div>
-
-                    <h2 data-en="About me">
-                        Sobre mim
-                    </h2>
-
-                    <p data-en="Curiosity, data and problem-solving.">
-                        Curiosidade, dados e resolução de problemas.
-                    </p>
-
+                    <h2 data-i18n="sobre.about-me">Sobre mim</h2>
+                    <p data-i18n="sobre.curiosity-data-and-problem-solving">Curiosidade, dados e resolução de problemas.</p>
                 </div>
-
             </div>
-
-            <!-- Conteúdo da seção -->
             <div class="about-grid">
-
-                <!-- Apresentação pessoal e profissional -->
                 <div class="about-copy">
-
-                    <p data-en="I am a Computer Science student at the Federal University of Juiz de Fora (UFJF), with an interest in Data Science, Data Analytics, Machine Learning and Artificial Intelligence.">
-
-                        Sou estudante de Ciência da Computação na
-                        Universidade Federal de Juiz de Fora (UFJF),
-                        com interesse em Ciência de Dados, Análise de Dados,
-                        Machine Learning e Inteligência Artificial.
-
-                    </p>
-
-                    <p data-en="I aim to transform data into meaningful information, using technology, analytical thinking and programming to solve real-world problems and support decision-making.">
-
-                        Busco transformar dados em informações relevantes,
-                        utilizando tecnologia, pensamento analítico e
-                        programação para solucionar problemas reais e
-                        contribuir para a tomada de decisões.
-
-                    </p>
-
-                    <p data-en="Alongside my academic and technical journey, I have developed experience in leadership, team management and project planning through my work at UFJF’s ICE Athletic Association, where I have held coordination, sports director and president roles.">
-
-                        Além da minha trajetória acadêmica e técnica,
-                        possuo experiência em liderança, gestão de equipes
-                        e planejamento de projetos, desenvolvida durante
-                        minha atuação na Atlética ICE da UFJF, onde exerci
-                        funções de coordenação, direção esportiva e
-                        presidência.
-
-                    </p>
-
-                    <p data-en="I am committed to continuous learning, improving my technical skills and developing solutions that connect data, technology and strategy.">
-
-                        Estou em constante aprendizado, buscando aprimorar
-                        minhas competências técnicas e desenvolver soluções
-                        que conectem dados, tecnologia e estratégia.
-
-                    </p>
-
+                    <p data-i18n="sobre.i-am-a-computer-science-student-at-the">Sou estudante de Ciência da Computação na Universidade Federal de Juiz de Fora (UFJF), com interesse em Ciência de Dados, Análise de Dados, Machine Learning e Inteligência Artificial.</p>
+                    <p data-i18n="sobre.i-aim-to-transform-data-into-meaningfu">Busco transformar dados em informações relevantes, utilizando tecnologia, pensamento analítico e programação para solucionar problemas reais e contribuir para a tomada de decisões.</p>
+                    <p data-i18n="sobre.alongside-my-academic-and-technical-jo">Além da minha trajetória acadêmica e técnica, possuo experiência em liderança, gestão de equipes e planejamento de projetos, desenvolvida durante minha atuação na Atlética ICE da UFJF, onde exerci funções de coordenação, direção esportiva e presidência.</p>
+                    <p data-i18n="sobre.i-am-committed-to-continuous-learning-">Estou em constante aprendizado, buscando aprimorar minhas competências técnicas e desenvolver soluções que conectem dados, tecnologia e estratégia.</p>
                 </div>
-
-                <!-- Pilares profissionais -->
                 <aside class="about-side">
-
-                    <!-- Título do painel lateral -->
                     <div class="side-label">
-
-                        <span data-en="What drives me">
-                            O que me move
-                        </span>
-
+                        <span data-i18n="sobre.what-drives-me">O que me move</span>
                     </div>
-
-                    <!-- Primeiro pilar: dados -->
                     <div class="focus-row">
-
-                        <svg class="icon"
-                             aria-hidden="true"
-                             focusable="false">
-
-                            <use href="#i-chart"></use>
-
-                        </svg>
-
+                        <svg aria-hidden="true" class="icon" focusable="false"><use href="assets/icons/sprite.svg#i-chart"></use></svg>
                         <div>
-
-                            <h3 data-en="Data with purpose">
-                                Dados com propósito
-                            </h3>
-
-                            <p data-en="Analysis and visualization to support decisions.">
-                                Análise e visualização para apoiar decisões.
-                            </p>
-
+                            <h3 data-i18n="sobre.data-with-purpose">Dados com propósito</h3>
+                            <p data-i18n="sobre.analysis-and-visualization-to-support-">Análise e visualização para apoiar decisões.</p>
                         </div>
-
                     </div>
-
-                    <!-- Segundo pilar: aprendizado -->
                     <div class="focus-row">
-
-                        <svg class="icon"
-                             aria-hidden="true"
-                             focusable="false">
-
-                            <use href="#i-brain"></use>
-
-                        </svg>
-
+                        <svg aria-hidden="true" class="icon" focusable="false"><use href="assets/icons/sprite.svg#i-brain"></use></svg>
                         <div>
-
-                            <h3 data-en="Technical curiosity">
-                                Curiosidade técnica
-                            </h3>
-
-                            <p data-en="Continuous learning in AI and Machine Learning.">
-                                Aprendizado contínuo em IA e Machine Learning.
-                            </p>
-
+                            <h3 data-i18n="sobre.technical-curiosity">Curiosidade técnica</h3>
+                            <p data-i18n="sobre.continuous-learning-in-ai-and-machine-">Aprendizado contínuo em IA e Machine Learning.</p>
                         </div>
-
                     </div>
-
-                    <!-- Terceiro pilar: liderança -->
                     <div class="focus-row">
-
-                        <svg class="icon"
-                             aria-hidden="true"
-                             focusable="false">
-
-                            <use href="#i-users"></use>
-
-                        </svg>
-
+                        <svg aria-hidden="true" class="icon" focusable="false"><use href="assets/icons/sprite.svg#i-users"></use></svg>
                         <div>
-
-                            <h3 data-en="Collaboration &amp; leadership">
-                                Colaboração e liderança
-                            </h3>
-
-                            <p data-en="Experience in people and project management.">
-                                Experiência em gestão de pessoas e projetos.
-                            </p>
-
+                            <h3 data-i18n="sobre.collaboration-leadership">Colaboração e liderança</h3>
+                            <p data-i18n="sobre.experience-in-people-and-project-manag">Experiência em gestão de pessoas e projetos.</p>
                         </div>
-
                     </div>
-
                 </aside>
-
             </div>
-
         </section>
 
         <!-- Projetos -->
         <section id="projetos" class="shell section">
-            <h2>Projetos selecionados</h2>
+            <!-- Cabeçalho da seção -->
+            <div class="section-heading">
+                <div class="section-index"><span>02</span><span class="index-line"></span></div>
+                <div>
+                    <h2 data-i18n="projetos.selected-projects">Projetos selecionados</h2>
+                    <p data-i18n="projetos.from-data-collection-to-solutions-appl">Da coleta de dados à solução: aplicações, pesquisa e automação.</p>
+                </div>
+            </div>
+            <!-- Os cards são preenchidos pelo JavaScript a partir do JSON -->
+            <div class="project-toolbar">
+                <p class="mono" id="project-count" aria-live="polite">—</p>
+            </div>
+            <p id="project-error" role="status" hidden></p>
+            <div class="project-grid" id="project-grid"></div>
+            <noscript><p>Ative o JavaScript para visualizar os projetos. <a href="https://github.com/BernardoSantDev">Veja os repositórios no GitHub.</a></p></noscript>
+            <!-- Modelo reutilizado para todos os projetos -->
+            <template id="project-template">
+                <article class="project-card">
+                    <div class="project-art" aria-hidden="true">
+                        <div class="art-top"><span></span><span></span></div>
+                        <svg viewBox="0 0 334 144"><use></use></svg>
+                        <div class="art-bottom"><span>PROJECT ARCHIVE</span><span></span></div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta"><span class="project-category"></span></div>
+                        <h3></h3>
+                        <p class="project-desc"></p>
+                        <p class="deliverable"></p>
+                        <div class="chips"></div>
+                        <div class="project-links"></div>
+                    </div>
+                </article>
+            </template>
+            <!-- Rodapé da seção -->
+            <div class="project-footer">
+                <p class="micro" data-i18n="projetos.conceptual-project-illustrations-not-s">Ilustrações conceituais dos projetos, não capturas de tela ou gráficos de resultados.</p>
+                <a class="link-arrow" href="https://github.com/BernardoSantDev" target="_blank" rel="noopener noreferrer"><span data-i18n="projetos.more-on-github">Mais no GitHub</span><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow"></use></svg></a>
+            </div>
         </section>
 
         <!-- Experiências profissionais e acadêmicas -->
         <section id="experiencias" class="shell section">
-            <h2>Experiências</h2>
+            <h2 data-i18n="experiencias.title">Experiências</h2>
         </section>
 
         <!-- Formação acadêmica e certificações -->
         <section id="formacao" class="shell section">
-            <h2>Formação acadêmica</h2>
+            <h2 data-i18n="formacao.title">Formação acadêmica</h2>
         </section>
 
         <!-- Competências técnicas, comportamentais e idiomas -->
         <section id="skills" class="shell section">
-            <h2>Skills &amp; tecnologias</h2>
+            <h2 data-i18n="skills.title">Skills &amp; tecnologias</h2>
         </section>
 
         <!-- Contato e redes sociais -->
         <section id="contato" class="shell section contact-section">
-            <h2>Contato</h2>
+            <h2 data-i18n="contato.title">Contato</h2>
         </section>
 
     </main>
@@ -850,7 +350,5 @@
     <footer class="site-footer">
         <p>&copy; 2026 Bernardo Sant' Ana</p>
     </footer>
-
 </body>
-
 </html>
