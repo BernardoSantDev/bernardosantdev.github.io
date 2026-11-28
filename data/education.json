@@ -1,0 +1,67 @@
+
+{
+    "title": {
+        "pt": "Formação acadêmica",
+        "en": "Education"
+    },
+    "subtitle": {
+        "pt": "Base acadêmica interdisciplinar e aprendizado contínuo.",
+        "en": "Interdisciplinary academic foundations and continuous learning."
+    },
+    "degrees": [
+        {
+            "id": "computer-science",
+            "title": {
+                "pt": "Ciência da Computação",
+                "en": "Computer Science"
+            },
+            "institution": {
+                "pt": "Universidade Federal de Juiz de Fora (UFJF)",
+                "en": "Federal University of Juiz de Fora (UFJF)"
+            },
+            "degree": {
+                "pt": "Bacharelado",
+                "en": "Bachelor’s degree"
+            },
+            "status": {
+                "pt": "Em andamento",
+                "en": "In progress"
+            },
+            "period": {
+                "pt": "Mar. 2023 — Dez. 2028 (previsão)",
+                "en": "Mar 2023 — Dec 2028 (expected)"
+            },
+            "description": {
+                "pt": "Formação em programação, algoritmos, estruturas de dados, bancos de dados, estatística, inteligência artificial e resolução de problemas computacionais.",
+                "en": "Studies in programming, algorithms, data structures, databases, statistics, AI and computational problem-solving."
+            }
+        },
+        {
+            "id": "exact-sciences",
+            "title": {
+                "pt": "Ciências Exatas",
+                "en": "Exact Sciences"
+            },
+            "institution": {
+                "pt": "Universidade Federal de Juiz de Fora (UFJF)",
+                "en": "Federal University of Juiz de Fora (UFJF)"
+            },
+            "degree": {
+                "pt": "Bacharelado",
+                "en": "Bachelor’s degree"
+            },
+            "status": {
+                "pt": "Em andamento",
+                "en": "In progress"
+            },
+            "period": {
+                "pt": "Mar. 2022 — Dez. 2027 (previsão)",
+                "en": "Mar 2022 — Dec 2027 (expected)"
+            },
+            "description": {
+                "pt": "Formação interdisciplinar com fundamentos em matemática, física, estatística e computação, voltada ao raciocínio lógico, pensamento analítico e resolução de problemas.",
+                "en": "Interdisciplinary studies in mathematics, physics, statistics and computing, focused on logical reasoning, analytical thinking and problem-solving."
+            }
+        }
+    ]
+}
