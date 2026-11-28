@@ -1,0 +1,51 @@
+
+/* Contêiner dos filtros de projetos */
+
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+    min-width: 0;
+}
+
+/* Estilo dos botões de filtragem */
+
+.filter-button {
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    background: transparent;
+    padding: 7px 13px;
+    font-size: 12px;
+    font-weight: 500;
+    color: var(--muted);
+    min-height: 36px;
+}
+
+/* Destaca o filtro selecionado */
+
+.filter-button[aria-pressed="true"] {
+    background: var(--button);
+    color: var(--inverse);
+    border-color: var(--button);
+}
+
+/* Destaca o botão sob o cursor */
+
+.filter-button:hover:not([aria-pressed="true"]) {
+    border-color: var(--line-strong);
+    color: var(--text);
+}
+
+/* Responsividade dos filtros */
+
+@media (max-width: 760px) {
+    .filters {
+        gap: 5px;
+    }
+
+    .filter-button {
+        font-size: 11px;
+        padding: 6px 9px;
+        min-height: 33px;
+    }
+}
