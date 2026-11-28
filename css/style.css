@@ -1348,3 +1348,148 @@ main {
         font-size: 11px;
     }
 }
+
+
+/*
+   15. SOBRE MIM
+*/
+
+/* Organização do conteúdo em duas colunas */
+
+.about-grid {
+    display: grid;
+
+    grid-template-columns: 1.45fr 1fr;
+
+    gap: 65px;
+
+    margin-left: 86px;
+}
+
+/* Parágrafos da apresentação profissional */
+
+.about-copy p {
+    font-size: 15px;
+
+    line-height: 1.85;
+
+    margin-bottom: 14px;
+}
+
+/* Destaca o primeiro parágrafo */
+
+.about-copy p:first-child {
+    font-size: 18px;
+
+    line-height: 1.65;
+
+    color: var(--text);
+
+    letter-spacing: -0.015em;
+}
+
+/* Remove o espaçamento do último parágrafo */
+
+.about-copy p:last-child {
+    margin-bottom: 0;
+}
+
+/* Painel lateral dos pilares profissionais */
+
+.about-side {
+    border-top: 1px solid var(--line);
+
+    padding-top: 15px;
+}
+
+/* Título do painel lateral */
+
+.side-label {
+    text-transform: uppercase;
+
+    color: var(--subtle);
+
+    margin-bottom: 9px;
+}
+
+/* Organização individual dos pilares profissionais */
+
+.focus-row {
+    display: flex;
+
+    gap: 13px;
+
+    align-items: flex-start;
+
+    padding: 18px 0;
+
+    border-bottom: 1px solid var(--line);
+}
+
+/* Ícones dos pilares */
+
+.focus-row > .icon {
+    width: 20px;
+    height: 20px;
+
+    color: var(--muted);
+
+    margin-top: 1px;
+}
+
+/* Títulos dos pilares */
+
+.focus-row h3 {
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+/* Descrições dos pilares */
+
+.focus-row p {
+    font-size: 12px;
+
+    margin-top: 4px;
+}
+
+
+/*
+   16. RESPONSIVIDADE DA SEÇÃO SOBRE MIM
+*/
+
+/* Ajustes para telas intermediárias */
+
+@media (max-width: 1000px) {
+
+    .about-grid {
+        gap: 32px;
+
+        margin-left: 0;
+    }
+}
+
+/* Ajustes para dispositivos móveis */
+
+@media (max-width: 760px) {
+
+    /* Organiza o conteúdo em uma única coluna */
+
+    .about-grid {
+        grid-template-columns: 1fr;
+
+        gap: 25px;
+    }
+
+    /* Ajusta o tamanho dos parágrafos */
+
+    .about-copy p {
+        font-size: 14px;
+    }
+
+    /* Mantém o destaque do primeiro parágrafo */
+
+    .about-copy p:first-child {
+        font-size: 17px;
+    }
+}
