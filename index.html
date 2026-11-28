@@ -96,10 +96,138 @@
         Ir para o conteúdo
     </a>
 
+    
     <!-- Menu de navegação -->
     <header class="site-header">
 
+        <div class="shell header-inner">
+
+            <!-- Identidade visual -->
+            <a href="#inicio"
+            class="brand"
+            aria-label="Bernardo Sant' Ana">
+
+                <span class="brand-mark">
+                    BS<span>.</span>
+                </span>
+
+                <span class="brand-text">
+                    BERNARDO<br>
+                    SANT' ANA
+                </span>
+
+            </a>
+
+            <!-- Links de navegação -->
+            <nav class="nav"
+                id="navigation"
+                aria-label="Navegação principal"
+                data-label-en="Main navigation">
+
+                <a href="#sobre">
+                    <span data-en="About">Sobre</span>
+                </a>
+
+                <a href="#projetos">
+                    <span data-en="Projects">Projetos</span>
+                </a>
+
+                <a href="#experiencias">
+                    <span data-en="Experience">Experiências</span>
+                </a>
+
+                <a href="#formacao">
+                    <span data-en="Education">Formação</span>
+                </a>
+
+                <a href="#skills">
+                    <span data-en="Skills">Skills</span>
+                </a>
+
+                <a href="#contato">
+                    <span data-en="Contact">Contato</span>
+                </a>
+
+            </nav>
+
+            <!-- Controles do cabeçalho -->
+            <div class="header-tools">
+
+                <!-- Seletor de idioma -->
+                <div class="language-switch"
+                    role="group"
+                    aria-label="Idioma"
+                    data-label-en="Language">
+
+                    <button type="button"
+                            data-language="pt"
+                            aria-pressed="true"
+                            title="Português">
+                        PT
+                    </button>
+
+                    <span>/</span>
+
+                    <button type="button"
+                            data-language="en"
+                            aria-pressed="false"
+                            title="English">
+                        EN
+                    </button>
+
+                </div>
+
+                <!-- Botão de alternância de tema -->
+                <button type="button"
+                        class="icon-button theme-toggle"
+                        id="theme-toggle"
+                        aria-label="Alternar tema"
+                        data-label-en="Toggle theme"
+                        title="Alternar tema">
+
+                    <svg class="icon sun-icon"
+                        aria-hidden="true"
+                        focusable="false">
+                        <use href="#i-sun"></use>
+                    </svg>
+
+                    <svg class="icon moon-icon"
+                        aria-hidden="true"
+                        focusable="false">
+                        <use href="#i-moon"></use>
+                    </svg>
+
+                </button>
+
+                <!-- Botão do menu para dispositivos móveis -->
+                <button type="button"
+                        class="icon-button menu-toggle"
+                        id="menu-toggle"
+                        aria-label="Abrir menu"
+                        data-label-en="Open menu"
+                        aria-expanded="false"
+                        aria-controls="navigation">
+
+                    <svg class="icon menu-open"
+                        aria-hidden="true"
+                        focusable="false">
+                        <use href="#i-menu"></use>
+                    </svg>
+
+                    <svg class="icon menu-close"
+                        aria-hidden="true"
+                        focusable="false">
+                        <use href="#i-close"></use>
+                    </svg>
+
+                </button>
+
+            </div>
+
+        </div>
+
     </header>
+
 
     <!-- Conteúdo principal -->
     <main id="main">
