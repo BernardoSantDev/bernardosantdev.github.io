@@ -1,30 +1,25 @@
 
-/* Inicialização do portfólio */
+/* Importação dos módulos do portfólio */
 
 import { initNavigation } from './navigation.js';
 import { loadProjects, renderProjects } from './projects.js';
 import { initProjectFilters } from './filters.js';
+import { loadExperiences, renderExperiences } from './experiences.js';
 
 // Inicializa a navegação
 const updateNavigation = initNavigation();
 
-// Inicializa os componentes do portfólio
-async function init() {
+/* Inicialização dos projetos */
 
+async function initProjects() {
     try {
-
-        // Carrega os dados dos projetos
         const projects = await loadProjects();
 
-        // Renderiza os cards
         renderProjects(projects);
 
-        // Inicializa os filtros interativos
         initProjectFilters(updateNavigation);
 
     } catch (error) {
-
-        // Trata possíveis erros de carregamento
         console.error(error);
 
         const message = document.querySelector('#project-error');
@@ -34,6 +29,42 @@ async function init() {
 
         message.hidden = false;
     }
+}
+
+/* Inicialização das experiências */
+
+async function initExperiences() {
+    try {
+        const experiences = await loadExperiences();
+
+        renderExperiences(experiences);
+
+    } catch (error) {
+        console.error(error);
+
+        const section = document.querySelector('#experiencias');
+        const message = document.createElement('p');
+
+        message.textContent =
+            'Não foi possível carregar as experiências.';
+
+        message.setAttribute('role', 'alert');
+
+        section.append(message);
+    }
+}
+
+/* Inicialização geral do portfólio */
+
+async function init() {
+    // Carrega os módulos de forma independente
+    await Promise.all([
+        initProjects(),
+        initExperiences()
+    ]);
+
+    // Atualiza a navegação após a montagem das seções
+    updateNavigation();
 }
 
 // Executa a inicialização

@@ -1,0 +1,219 @@
+
+/* Organização das experiências por instituição */
+
+.experience-group {
+    display: grid;
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: 44px;
+    border-top: 1px solid var(--line);
+    padding: 29px 0 15px;
+}
+
+.experience-group + .experience-group {
+    margin-top: 15px;
+}
+
+/* Identificação da instituição */
+
+.institution {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.institution-icon {
+    display: grid;
+    place-items: center;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    border-radius: 5px;
+    width: 43px;
+    height: 43px;
+    flex: none;
+}
+
+.institution-icon .icon {
+    width: 22px;
+    height: 22px;
+}
+
+.institution h3 {
+    font-size: 17px;
+    letter-spacing: -.025em;
+    font-weight: 650;
+    margin-bottom: 7px;
+    line-height: 1.35;
+}
+
+.institution .micro {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 1.5;
+    display: block;
+}
+
+.institution .date {
+    display: block;
+    margin-top: 10px;
+}
+
+/* Linha do tempo profissional */
+
+.timeline {
+    border-left: 1px solid var(--line-strong);
+    padding-left: 25px;
+}
+
+.timeline-item {
+    position: relative;
+    padding-bottom: 27px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 5px;
+}
+
+/* Marcadores da linha do tempo */
+
+.timeline-dot {
+    position: absolute;
+    width: 9px;
+    height: 9px;
+    background: var(--bg);
+    border: 1px solid var(--muted);
+    border-radius: 50%;
+    left: -30px;
+    top: 7px;
+}
+
+.timeline-item:first-child .timeline-dot {
+    background: var(--text);
+    border-color: var(--text);
+}
+
+/* Cabeçalho de cada cargo */
+
+.role-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+}
+
+.role-heading h4 {
+    font-size: 20px;
+    font-weight: 650;
+    letter-spacing: -.025em;
+}
+
+.role-heading .date {
+    font-size: 10px;
+}
+
+/* Descrição das experiências */
+
+.timeline-item p {
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 7px;
+}
+
+.experience-extra {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 13px !important;
+}
+
+.experience-extra .inline-link {
+    font-size: 12px;
+}
+
+/* Grade de indicadores e resultados */
+
+.metrics {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 7px;
+    margin-top: 17px;
+}
+
+.metric {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    padding: 13px 14px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    border-radius: 5px;
+}
+
+.metric strong {
+    font: 650 26px/1.1 var(--sans);
+    letter-spacing: -.04em;
+}
+
+.metric > span {
+    font-size: 11px;
+    line-height: 1.4;
+    color: var(--muted);
+}
+
+/* Ajustes para telas intermediárias */
+
+@media (max-width: 1000px) {
+    .experience-group {
+        grid-template-columns: 205px minmax(0, 1fr);
+        gap: 27px;
+    }
+}
+
+/* Ajustes para dispositivos móveis */
+
+@media (max-width: 760px) {
+    .experience-group {
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding-top: 20px;
+    }
+
+    .timeline {
+        margin-left: 8px;
+        padding-left: 20px;
+    }
+
+    .timeline-dot {
+        left: -25px;
+    }
+
+    .role-heading {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .role-heading h4 {
+        font-size: 19px;
+    }
+
+    .metrics {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .metric {
+        padding: 11px;
+    }
+
+    .metric strong {
+        font-size: 23px;
+    }
+}
+
+/* Ajustes para telas muito pequenas */
+
+@media (max-width: 370px) {
+    .metrics {
+        gap: 5px;
+    }
+}

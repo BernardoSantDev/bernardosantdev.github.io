@@ -1,0 +1,220 @@
+
+{
+    "title": {
+        "pt": "Experiências",
+        "en": "Experience"
+    },
+    "subtitle": {
+        "pt": "Pesquisa acadêmica, gestão e liderança em projetos reais.",
+        "en": "Academic research, management and leadership in real projects."
+    },
+    "institutions": [
+        {
+            "name": {
+                "pt": "Universidade Federal de Juiz de Fora",
+                "en": "Federal University of Juiz de Fora"
+            },
+            "subtitle": {
+                "pt": "Pesquisa acadêmica · UFJF",
+                "en": "Academic research · UFJF"
+            },
+            "icon": "i-graduation",
+            "roles": [
+                {
+                    "title": {
+                        "pt": "Pesquisador de Iniciação Científica",
+                        "en": "Undergraduate Researcher"
+                    },
+                    "period": {
+                        "pt": "Out. 2026 — Atualmente",
+                        "en": "Oct 2026 — Present"
+                    },
+                    "description": [
+                        {
+                            "pt": "Coleta, limpeza, tratamento e análise exploratória de dados relacionados à utilização de Inteligência Artificial no Instituto de Ciências Humanas (ICH/UFJF).",
+                            "en": "Data collection, cleaning, preprocessing and exploratory analysis related to the use of Artificial Intelligence at the Institute of Human Sciences (ICH/UFJF)."
+                        },
+                        {
+                            "pt": "Desenvolvimento de visualizações, indicadores e dashboards interativos para apoiar a pesquisa e a tomada de decisões institucionais.",
+                            "en": "Development of visualizations, indicators and interactive dashboards to support research and institutional decision-making."
+                        }
+                    ],
+                    "supervisor": {
+                        "name": "Ian Kisil Marino",
+                        "url": "https://www.linkedin.com/in/ian-kisil-marino/?locale=pt"
+                    },
+                    "project": {
+                        "label": {
+                            "pt": "Projeto relacionado",
+                            "en": "Related project"
+                        },
+                        "url": "https://github.com/BernardoSantDev/Analise-IA-ICH-UFJF"
+                    }
+                }
+            ]
+        },
+        {
+            "name": {
+                "pt": "Atlética ICE — UFJF",
+                "en": "ICE Athletic Association — UFJF"
+            },
+            "subtitle": {
+                "pt": "Associação Atlética Acadêmica do Instituto de Ciências Exatas",
+                "en": "Academic Athletic Association of the Institute of Exact Sciences"
+            },
+            "period": {
+                "pt": "Mai. 2022 — Atualmente",
+                "en": "May 2022 — Present"
+            },
+            "icon": "i-users",
+            "roles": [
+                {
+                    "title": {
+                        "pt": "Presidente",
+                        "en": "President"
+                    },
+                    "period": {
+                        "pt": "Mar. 2025 — Atualmente",
+                        "en": "Mar 2025 — Present"
+                    },
+                    "description": [
+                        {
+                            "pt": "Responsável pela gestão estratégica e operacional da associação, liderando equipes multidisciplinares e coordenando atividades esportivas, administrativas, financeiras e de marketing.",
+                            "en": "Responsible for strategic and operational management of the association, leading multidisciplinary teams and coordinating sports, administrative, financial and marketing activities."
+                        },
+                        {
+                            "pt": "Planejamento e execução de projetos, eventos e competições universitárias, gestão de recursos financeiros, negociação com fornecedores e parceiros, além do acompanhamento de resultados e indicadores para apoiar a tomada de decisões.",
+                            "en": "Planning and execution of projects, events and university competitions; financial resource management, supplier and partner negotiations, and tracking results and indicators to support decision-making."
+                        },
+                        {
+                            "pt": "Desenvolvimento de estratégias para engajamento da comunidade acadêmica, organização de processos internos e fortalecimento institucional.",
+                            "en": "Development of strategies for academic community engagement, internal process organization and institutional growth."
+                        }
+                    ],
+                    "metrics": [
+                        {
+                            "value": "150+",
+                            "label": {
+                                "pt": "Atletas",
+                                "en": "Athletes"
+                            }
+                        },
+                        {
+                            "value": "12",
+                            "label": {
+                                "pt": "Títulos",
+                                "en": "Titles won"
+                            }
+                        },
+                        {
+                            "value": "90",
+                            "label": {
+                                "pt": "Atletas em viagens",
+                                "en": "Athletes on trips"
+                            }
+                        },
+                        {
+                            "value": "12",
+                            "label": {
+                                "pt": "Novos produtos",
+                                "en": "New products"
+                            }
+                        },
+                        {
+                            "value": {
+                                "pt": "2º",
+                                "en": "2nd"
+                            },
+                            "label": {
+                                "pt": "Geral · Universitárius",
+                                "en": "Overall · Universitárius"
+                            }
+                        },
+                        {
+                            "value": {
+                                "pt": "4º",
+                                "en": "4th"
+                            },
+                            "label": {
+                                "pt": "Geral · CAV",
+                                "en": "Overall · CAV"
+                            }
+                        }
+                    ],
+                    "extra": {
+                        "pt": "Organização de viagens com 90 atletas para Governador Valadares e Alfenas (MG) e desenvolvimento de projeto com a Escola Estadual Tancredo Neves, em Juiz de Fora.",
+                        "en": "Organized trips with 90 athletes to Governador Valadares and Alfenas (MG), and developed a project with the Tancredo Neves State School in Juiz de Fora."
+                    }
+                },
+                {
+                    "title": {
+                        "pt": "Diretor Esportivo",
+                        "en": "Sports Director"
+                    },
+                    "period": {
+                        "pt": "Dez. 2024 — Mar. 2026",
+                        "en": "Dec 2024 — Mar 2026"
+                    },
+                    "description": [
+                        {
+                            "pt": "Responsável pelo planejamento, organização e gerenciamento das atividades esportivas da associação, coordenando modalidades, equipes, treinadores e calendários de treinamentos.",
+                            "en": "Responsible for planning, organizing and managing sports activities, coordinating sports disciplines, teams, coaches and training schedules."
+                        },
+                        {
+                            "pt": "Organização da participação em competições universitárias, acompanhamento do desempenho esportivo, gestão de recursos e planejamento logístico.",
+                            "en": "Organization of university competition participation, sports performance tracking, resource management and logistics planning."
+                        },
+                        {
+                            "pt": "Atuação na integração entre atletas e coordenadores, desenvolvimento de estratégias para ampliar a participação esportiva e melhoria dos processos internos da diretoria.",
+                            "en": "Facilitated collaboration between athletes and coordinators, developed strategies to increase participation and improved internal department processes."
+                        }
+                    ],
+                    "metrics": [
+                        {
+                            "value": "14",
+                            "label": {
+                                "pt": "Modalidades",
+                                "en": "Sports disciplines"
+                            }
+                        },
+                        {
+                            "value": "150+",
+                            "label": {
+                                "pt": "Atletas",
+                                "en": "Athletes"
+                            }
+                        }
+                    ],
+                    "extra": {
+                        "pt": "Parceria com a Escola Estadual Tancredo Neves para utilização de quadras destinadas ao treinamento dos atletas.",
+                        "en": "Established a partnership with Tancredo Neves State School to provide courts for athlete training."
+                    }
+                },
+                {
+                    "title": {
+                        "pt": "Coordenador de Basquete",
+                        "en": "Basketball Coordinator"
+                    },
+                    "period": {
+                        "pt": "Mai. 2022 — Dez. 2024",
+                        "en": "May 2022 — Dec 2024"
+                    },
+                    "description": [
+                        {
+                            "pt": "Responsável pela coordenação da equipe de basquete da associação, organizando treinamentos, calendários esportivos e participação em competições universitárias.",
+                            "en": "Responsible for coordinating the association’s basketball team, organizing training, sports schedules and participation in university competitions."
+                        },
+                        {
+                            "pt": "Gestão e comunicação com atletas, planejamento de atividades, acompanhamento do desempenho da equipe e organização dos recursos necessários para a modalidade.",
+                            "en": "Athlete management and communication, activity planning, team performance monitoring and organization of necessary resources."
+                        },
+                        {
+                            "pt": "Atuação no desenvolvimento e engajamento dos atletas, promovendo integração, trabalho em equipe e fortalecimento da modalidade dentro da comunidade acadêmica.",
+                            "en": "Supported athlete development and engagement, promoting teamwork and strengthening the sport within the academic community."
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}
