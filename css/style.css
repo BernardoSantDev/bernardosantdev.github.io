@@ -1,43 +1,48 @@
+
+/*
+   01. VARIÁVEIS GLOBAIS E IDENTIDADE VISUAL
+*/
+
 :root {
     color-scheme: dark;
 
-    /* Backgrounds */
+    /* Cores de fundo */
     --bg: #0a0a0a;
     --surface: #121212;
     --surface-2: #171717;
     --art-bg: #101010;
 
-    /* Text colors */
+    /* Cores dos textos */
     --text: #f2f2f2;
     --muted: #a6a6a6;
     --subtle: #888888;
 
-    /* Borders */
+    /* Bordas e divisórias */
     --line: #2d2d2d;
     --line-strong: #4d4d4d;
 
-    /* Buttons */
+    /* Cores dos botões */
     --inverse: #111111;
     --button: #eeeeee;
 
-    /* Header */
+    /* Fundo do cabeçalho */
     --header: rgba(10, 10, 10, 0.94);
 
-    /* Typography */
+    /* Tipografia */
     --sans: Inter, system-ui, -apple-system,
             BlinkMacSystemFont, 'Segoe UI', sans-serif;
 
     --mono: 'JetBrains Mono', ui-monospace,
             SFMono-Regular, Consolas, monospace;
 
-    /* Layout */
+    /* Dimensões do layout */
     --max: 1160px;
     --nav-h: 76px;
 }
 
 
 /*
-   02. RESET & GLOBAL STYLES
+   02. RESET E ESTILOS GLOBAIS
 */
 
 *,*::before,*::after {
@@ -94,9 +99,8 @@ button[hidden],article[hidden] {
 }
 
 
-
-/* 
-   03. LIGHT THEME
+/*
+   03. TEMA CLARO
 */
 
 :root[data-theme="light"] {
@@ -121,9 +125,8 @@ button[hidden],article[hidden] {
 }
 
 
-
 /*
-   04. TYPOGRAPHY
+   04. TIPOGRAFIA
 */
 
 .mono,
@@ -155,9 +158,8 @@ button[hidden],article[hidden] {
 }
 
 
-
 /*
-   05. CONTAINERS & SECTIONS
+   05. CONTÊINERES E SEÇÕES
 */
 
 .shell {
@@ -207,9 +209,8 @@ button[hidden],article[hidden] {
 }
 
 
-
 /*
-   06. REUSABLE COMPONENTS
+   06. COMPONENTES REUTILIZÁVEIS
 */
 
 .icon {
@@ -289,9 +290,8 @@ button[hidden],article[hidden] {
 }
 
 
-
 /*
-   07. ACCESSIBILITY
+   07. ACESSIBILIDADE
 */
 
 button:focus-visible,
@@ -317,10 +317,8 @@ a:focus-visible {
 }
 
 
-
-
 /*
-   08. GLOBAL RESPONSIVE STYLES
+   08. ESTILOS GLOBAIS DE RESPONSIVIDADE
 */
 
 @media (max-width: 1000px) {
@@ -381,7 +379,7 @@ a:focus-visible {
     }
 }
 
-/* Respect user motion preferences */
+/* Respeita a preferência do usuário por movimentos reduzidos */
 
 @media (prefers-reduced-motion: reduce) {
     html {
