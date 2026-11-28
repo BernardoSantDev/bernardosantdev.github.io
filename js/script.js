@@ -82,7 +82,6 @@ window.matchMedia('(min-width: 761px)')
     });
 
 
-
 /*
    02. NAVEGAÇÃO ATIVA
 */

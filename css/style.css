@@ -45,7 +45,9 @@
    02. RESET E ESTILOS GLOBAIS
 */
 
-*,*::before,*::after {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
@@ -64,7 +66,9 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-body,button,a {
+body,
+button,
+a {
     transition:
         background-color 0.2s,
         color 0.2s,
@@ -82,11 +86,18 @@ button {
     cursor: pointer;
 }
 
-h1,h2,h3,h4,p {
+h1,
+h2,
+h3,
+h4,
+p {
     margin: 0;
 }
 
-h1,h2,h3,h4 {
+h1,
+h2,
+h3,
+h4 {
     line-height: 1.18;
 }
 
@@ -94,7 +105,8 @@ p {
     color: var(--muted);
 }
 
-button[hidden],article[hidden] {
+button[hidden],
+article[hidden] {
     display: none !important;
 }
 
@@ -227,6 +239,8 @@ button[hidden],article[hidden] {
     overflow: hidden;
 }
 
+/* Estilo principal dos botões */
+
 .button {
     display: inline-flex;
     align-items: center;
@@ -244,6 +258,8 @@ button[hidden],article[hidden] {
     min-height: 46px;
 }
 
+/* Botão com preenchimento sólido */
+
 .button-solid {
     background: var(--button);
     color: var(--inverse);
@@ -252,6 +268,8 @@ button[hidden],article[hidden] {
 .button-solid:hover {
     opacity: 0.85;
 }
+
+/* Botão com contorno */
 
 .button-outline {
     border-color: var(--line-strong);
@@ -268,6 +286,8 @@ button[hidden],article[hidden] {
     width: 16px;
     height: 16px;
 }
+
+/* Botões com ícones */
 
 .icon-button {
     display: inline-flex;
@@ -300,6 +320,8 @@ a:focus-visible {
     outline-offset: 4px;
 }
 
+/* Link para acessar diretamente o conteúdo principal */
+
 .skip-link {
     position: fixed;
     top: -100px;
@@ -321,7 +343,10 @@ a:focus-visible {
    08. ESTILOS GLOBAIS DE RESPONSIVIDADE
 */
 
+/* Ajustes para telas intermediárias */
+
 @media (max-width: 1000px) {
+
     :root {
         --nav-h: 68px;
     }
@@ -335,7 +360,10 @@ a:focus-visible {
     }
 }
 
+/* Ajustes para dispositivos móveis */
+
 @media (max-width: 760px) {
+
     :root {
         --nav-h: 62px;
     }
@@ -373,7 +401,10 @@ a:focus-visible {
     }
 }
 
+/* Ajustes para telas muito pequenas */
+
 @media (max-width: 370px) {
+
     .shell {
         width: calc(100% - 28px);
     }
@@ -382,6 +413,7 @@ a:focus-visible {
 /* Respeita a preferência do usuário por movimentos reduzidos */
 
 @media (prefers-reduced-motion: reduce) {
+
     html {
         scroll-behavior: auto;
     }
@@ -395,10 +427,11 @@ a:focus-visible {
 }
 
 
-
 /*
    09. CABEÇALHO E NAVEGAÇÃO
 */
+
+/* Cabeçalho fixo */
 
 .site-header {
     position: fixed;
@@ -433,7 +466,6 @@ main {
     padding-top: var(--nav-h);
 }
 
-
 /* Identidade visual */
 
 .brand {
@@ -466,8 +498,6 @@ main {
 
     color: var(--muted);
 }
-
-
 
 /* Links de navegação */
 
@@ -513,7 +543,6 @@ main {
     background: var(--text);
 }
 
-
 /* Controles do cabeçalho */
 
 .header-tools {
@@ -552,7 +581,6 @@ main {
     font-weight: 700;
 }
 
-
 /* Botão de alternância de tema */
 
 .theme-toggle .moon-icon,
@@ -565,7 +593,6 @@ main {
 :root[data-theme="light"] .theme-toggle .moon-icon {
     display: block;
 }
-
 
 /* Botão do menu para dispositivos móveis */
 
@@ -682,5 +709,642 @@ main {
 
     .brand-text {
         display: none;
+    }
+}
+
+
+/*
+   11. APRESENTAÇÃO PRINCIPAL
+*/
+
+.hero {
+    position: relative;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.5fr)
+        minmax(280px, 0.86fr);
+
+    column-gap: clamp(36px, 6vw, 92px);
+
+    align-items: center;
+
+    padding-top: 90px;
+    padding-bottom: 28px;
+
+    min-height: 610px;
+}
+
+/* Contêiner da apresentação profissional */
+
+.hero-copy {
+    padding-bottom: 36px;
+}
+
+/* Identificação da área de atuação */
+
+.hero-eyebrow {
+    margin-bottom: 26px;
+    font-size: 12px;
+}
+
+/* Quadrado decorativo */
+
+.tiny-square {
+    width: 7px;
+    height: 7px;
+
+    display: inline-block;
+
+    background: var(--text);
+}
+
+/* Linha decorativa */
+
+.eyebrow-line {
+    height: 1px;
+    width: 39px;
+
+    background: var(--line-strong);
+}
+
+/* Nome principal */
+
+.hero h1 {
+    font-size: clamp(66px, 7.6vw, 111px);
+
+    font-weight: 800;
+    line-height: 0.95;
+    letter-spacing: -0.055em;
+
+    margin: 0 0 27px;
+}
+
+/* Destaque do ponto final */
+
+.hero-period {
+    color: var(--subtle);
+}
+
+/* Frase de apresentação */
+
+.hero-tagline {
+    color: var(--text);
+
+    font-size: clamp(20px, 2.4vw, 28px);
+
+    letter-spacing: -0.035em;
+    font-weight: 500;
+    line-height: 1.3;
+
+    max-width: 520px;
+}
+
+/* Descrição profissional */
+
+.hero-description {
+    max-width: 515px;
+
+    margin-top: 18px;
+
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+/* Contêiner dos botões de ação */
+
+.hero-actions {
+    margin-top: 28px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+/* Contêiner das redes sociais */
+
+.hero-socials {
+    display: flex;
+
+    gap: 22px;
+    flex-wrap: wrap;
+
+    margin-top: 25px;
+}
+
+/* Links das redes sociais */
+
+.social-link {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    color: var(--muted);
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+/* Destaca o link sob o cursor */
+
+.social-link:hover {
+    color: var(--text);
+}
+
+/* Dimensões dos ícones sociais */
+
+.social-link .icon {
+    width: 16px;
+    height: 16px;
+}
+
+/* Dimensões da seta diagonal */
+
+.social-link .icon:last-child {
+    width: 12px;
+    height: 12px;
+
+    opacity: 0.65;
+}
+
+
+/*
+   12. PAINEL VISUAL
+*/
+
+/* Estrutura do painel visual */
+
+.hero-visual {
+    border: 1px solid var(--line);
+    background: var(--surface);
+
+    border-radius: 8px;
+
+    padding: 20px 22px 17px;
+
+    margin-bottom: 32px;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Cabeçalho e rodapé do painel */
+
+.hero-visual-top,
+.hero-visual-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    font: 500 10px var(--mono);
+
+    color: var(--subtle);
+
+    letter-spacing: 0.06em;
+}
+
+/* Símbolo decorativo */
+
+.visual-cross {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1;
+}
+
+/* Contêiner da ilustração geométrica */
+
+.hero-grid-art {
+    position: relative;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    min-height: 218px;
+
+    background-image:
+        radial-gradient(
+            var(--line-strong) 0.65px,
+            transparent 0.65px
+        );
+
+    background-size: 14px 14px;
+
+    margin: 20px -3px 18px;
+
+    border: 1px solid var(--line);
+    border-radius: 3px;
+
+    overflow: hidden;
+}
+
+/* Dimensionamento da ilustração SVG */
+
+.hero-grid-art svg {
+    width: 100%;
+
+    max-width: 340px;
+    max-height: 238px;
+
+    padding: 9px 10px;
+
+    color: var(--text);
+
+    filter: drop-shadow(
+        0 0 15px rgba(150, 150, 150, 0.08)
+    );
+}
+
+/* Lista das áreas de interesse */
+
+.visual-disciplines {
+    border-top: 1px solid var(--line);
+}
+
+/* Organização de cada área */
+
+.visual-disciplines > div {
+    display: flex;
+    align-items: center;
+
+    gap: 11px;
+
+    padding: 9px 0;
+
+    border-bottom: 1px solid var(--line);
+
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* Numeração das áreas */
+
+.visual-disciplines .mono {
+    color: var(--subtle);
+
+    font-size: 10px;
+}
+
+/* Ponto decorativo */
+
+.visual-dot {
+    width: 4px;
+    height: 4px;
+
+    border-radius: 50%;
+
+    background: var(--muted);
+
+    margin-left: auto;
+}
+
+/* Localização no rodapé do painel */
+
+.hero-visual-bottom {
+    justify-content: flex-start;
+
+    gap: 6px;
+
+    margin-top: 16px;
+
+    letter-spacing: 0;
+}
+
+/* Dimensões do ícone de localização */
+
+.hero-visual-bottom .icon {
+    width: 13px;
+    height: 13px;
+}
+
+/* Rodapé da apresentação principal */
+
+.hero-footer {
+    grid-column: 1 / -1;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    color: var(--subtle);
+
+    padding-top: 14px;
+
+    border-top: 1px solid var(--line);
+}
+
+/* Indicador de rolagem */
+
+.scroll-cue {
+    display: inline-flex;
+    align-items: center;
+
+    gap: 7px;
+
+    font-size: 11px;
+}
+
+.scroll-cue .icon {
+    width: 15px;
+    height: 15px;
+}
+
+.scroll-cue:hover {
+    color: var(--text);
+}
+
+
+/*
+   13. INDICADORES PROFISSIONAIS
+*/
+
+/* Faixa de indicadores */
+
+.facts-band {
+    background: var(--surface);
+
+    border-block: 1px solid var(--line);
+}
+
+/* Organização dos quatro indicadores */
+
+.facts-inner {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    padding-block: 24px;
+}
+
+/* Estilização individual dos indicadores */
+
+.facts-inner > div {
+    display: grid;
+
+    gap: 3px;
+
+    padding: 5px 25px;
+
+    border-left: 1px solid var(--line);
+}
+
+/* Remove a borda do primeiro indicador */
+
+.facts-inner > div:first-child {
+    border: 0;
+
+    padding-left: 0;
+}
+
+/* Valores numéricos */
+
+.facts-inner strong {
+    font-size: 29px;
+    font-weight: 700;
+
+    letter-spacing: -0.045em;
+    line-height: 1.2;
+
+    font-variant-numeric: tabular-nums;
+}
+
+/* Descrição dos indicadores */
+
+.facts-inner > div > span {
+    font-size: 11px;
+
+    color: var(--muted);
+}
+
+
+/*
+   14. RESPONSIVIDADE DA APRESENTAÇÃO PRINCIPAL
+*/
+
+/* Ajustes para telas intermediárias */
+
+@media (max-width: 1000px) {
+
+    .hero {
+        padding-top: 65px;
+
+        min-height: 540px;
+
+        gap: 36px;
+    }
+
+    .hero h1 {
+        font-size: clamp(58px, 8.4vw, 90px);
+    }
+
+    .hero-visual {
+        padding: 16px;
+    }
+
+    .hero-grid-art {
+        min-height: 170px;
+    }
+
+    .hero-grid-art svg {
+        max-height: 210px;
+    }
+}
+
+/* Ajustes para dispositivos móveis */
+
+@media (max-width: 760px) {
+
+    /* Organiza a apresentação em uma coluna */
+
+    .hero {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+
+        min-height: auto;
+
+        padding-top: 48px;
+        padding-bottom: 17px;
+    }
+
+    .hero-copy {
+        padding-bottom: 0;
+    }
+
+    /* Ajusta a tipografia */
+
+    .hero h1 {
+        font-size: clamp(58px, 12vw, 92px);
+
+        margin-bottom: 21px;
+    }
+
+    .hero-eyebrow {
+        margin-bottom: 21px;
+
+        font-size: 10px;
+    }
+
+    .hero-tagline {
+        font-size: 24px;
+    }
+
+    .hero-description {
+        font-size: 14px;
+
+        margin-top: 13px;
+    }
+
+    /* Ajusta os botões e links */
+
+    .hero-actions {
+        margin-top: 22px;
+    }
+
+    .hero-socials {
+        margin-top: 21px;
+
+        gap: 20px;
+    }
+
+    /* Organiza o painel visual em duas colunas */
+
+    .hero-visual {
+        margin: 16px 0 10px;
+
+        display: grid;
+
+        grid-template-columns:
+            minmax(0, 1fr)
+            minmax(0, 1fr);
+
+        column-gap: 16px;
+
+        padding: 14px;
+
+        align-items: center;
+    }
+
+    .hero-visual-top,
+    .hero-visual-bottom {
+        grid-column: 1 / -1;
+    }
+
+    .hero-grid-art {
+        min-height: 118px;
+
+        margin: 10px 0 0;
+    }
+
+    .hero-grid-art svg {
+        max-height: 160px;
+
+        padding: 5px;
+    }
+
+    /* Ajusta a lista de áreas */
+
+    .visual-disciplines > div {
+        font-size: 11px;
+
+        padding: 7px 0;
+
+        gap: 6px;
+    }
+
+    .visual-disciplines .mono {
+        font-size: 9px;
+    }
+
+    .hero-visual-bottom {
+        margin-top: 10px;
+    }
+
+    /* Ajusta o rodapé da apresentação */
+
+    .hero-footer {
+        padding-top: 11px;
+    }
+
+    .hero-footer > .mono {
+        font-size: 9px;
+    }
+
+    /* Organiza os indicadores em duas colunas */
+
+    .facts-inner {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+        gap: 0;
+
+        padding: 13px 0;
+    }
+
+    .facts-inner > div {
+        padding: 11px 15px;
+    }
+
+    /* Remove a borda dos indicadores ímpares */
+
+    .facts-inner > div:nth-child(odd) {
+        border-left: 0;
+
+        padding-left: 0;
+    }
+
+    /* Adiciona uma divisória na segunda linha */
+
+    .facts-inner > div:nth-child(n+3) {
+        border-top: 1px solid var(--line);
+    }
+
+    .facts-inner strong {
+        font-size: 26px;
+    }
+
+    /* Ajusta os botões para telas menores */
+
+    .button {
+        padding: 11px 13px;
+
+        gap: 8px;
+
+        font-size: 12px;
+    }
+}
+
+/* Ajustes para telas muito pequenas */
+
+@media (max-width: 370px) {
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .hero-visual {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-grid-art {
+        max-height: 150px;
+    }
+
+    .hero-grid-art svg {
+        max-height: 145px;
+    }
+
+    .visual-disciplines {
+        margin-top: 10px;
+    }
+
+    .hero-actions .button {
+        font-size: 11px;
     }
 }
