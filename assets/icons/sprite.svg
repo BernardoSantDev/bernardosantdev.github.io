@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+    <!-- Sol -->
+    <symbol fill="none" id="i-sun" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"></path></symbol>
+    <!-- Lua -->
+    <symbol fill="none" id="i-moon" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M20.8 14.3A9 9 0 0 1 9.7 3.2a9 9 0 1 0 11.1 11.1Z"></path></symbol>
+    <!-- Menu -->
+    <symbol fill="none" id="i-menu" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"></path></symbol>
+    <!-- Fechar -->
+    <symbol fill="none" id="i-close" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"></path></symbol>
+    <!-- Seta diagonal -->
+    <symbol fill="none" id="i-arrow" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"></path></symbol>
+    <!-- Download -->
+    <symbol fill="none" id="i-download" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"></path></symbol>
+    <!-- GitHub -->
+    <symbol fill="none" id="i-github" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.22 3.27.94.1-.73.39-1.22.71-1.5-2.5-.29-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.09 1.15a10.7 10.7 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.7.11 2.98.73.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.15 5.55.41.36.77 1.04.77 2.1v3.12c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z" fill="currentColor" stroke="none"></path></symbol>
+    <!-- LinkedIn -->
+    <symbol fill="none" id="i-linkedin" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M20.5 2h-17A1.5 1.5 0 0 0 2 3.5v17A1.5 1.5 0 0 0 3.5 22h17a1.5 1.5 0 0 0 1.5-1.5v-17A1.5 1.5 0 0 0 20.5 2ZM8 19H5V9h3ZM6.5 7.75a1.75 1.75 0 1 1 0-3.5 1.75 1.75 0 0 1 0 3.5ZM19 19h-3v-5.5c0-3.3-3-3-3 0V19h-3V9h3v1.5c1.4-2.6 6-2.6 6 2.5Z" fill="currentColor" stroke="none"></path></symbol>
+    <!-- E-mail -->
+    <symbol fill="none" id="i-mail" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="14" rx="2" width="18" x="3" y="5"></rect><path d="m3 7 9 6 9-6"></path></symbol>
+    <!-- Localização -->
+    <symbol fill="none" id="i-pin" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path><circle cx="12" cy="10" r="2.5"></circle></symbol>
+    <!-- Seta para baixo -->
+    <symbol fill="none" id="i-down" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"></path></symbol>
+    <!-- Gráfico -->
+    <symbol fill="none" id="i-chart" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M3 3v18h18M7 16v-4m5 4V7m5 9v-7"></path></symbol>
+    <!-- Inteligência artificial -->
+    <symbol fill="none" id="i-brain" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M12 5a3 3 0 0 0-5-2 4 4 0 0 0-4 5 4 4 0 0 0 0 7 4 4 0 0 0 4 5 3 3 0 0 0 5-2m0-13a3 3 0 0 1 5-2 4 4 0 0 1 4 5 4 4 0 0 1 0 7 4 4 0 0 1-4 5 3 3 0 0 1-5-2V5m-5 3h2m6 0h2M7 16h2m6 0h2"></path></symbol>
+    <!-- Pessoas -->
+    <symbol fill="none" id="i-users" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"></circle><path d="M2 21v-3a7 7 0 0 1 14 0v3m0-16a3 3 0 0 1 0 6m2 3a6 6 0 0 1 4 6"></path></symbol>
+    <!-- Python -->
+    <symbol fill="none" id="i-python" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="M12 2C6 2 6 5 6 5v3h7v1H5a4 4 0 0 0-3 4c0 4 3 5 5 5h2v-4c0-2 1-3 3-3h5c2 0 3-2 3-4V6c0-3-2-4-8-4Z" fill="currentColor" stroke="none"></path><path d="M12 22c6 0 6-3 6-3v-3h-7v-1h8a4 4 0 0 0 3-4c0-4-3-5-5-5h-2v4c0 2-1 3-3 3H7c-2 0-3 2-3 4v1c0 3 2 4 8 4Z" fill="currentColor" opacity=".55" stroke="none"></path><circle cx="9" cy="5" fill="var(--surface)" r="1" stroke="none"></circle><circle cx="15" cy="19" fill="var(--surface)" r="1" stroke="none"></circle></symbol>
+    <!-- Terminal -->
+    <symbol fill="none" id="i-terminal" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="16" rx="2" width="18" x="3" y="4"></rect><path d="m6 9 3 3-3 3m6 1h5"></path></symbol>
+    <!-- Código -->
+    <symbol fill="none" id="i-code" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><path d="m8 5-6 7 6 7m8-14 6 7-6 7m-2-17-4 20"></path></symbol>
+    <!-- Fluxo de dados -->
+    <symbol fill="none" id="i-workflow" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="6" rx="1" width="6" x="3" y="3"></rect><rect height="6" rx="1" width="6" x="15" y="15"></rect><path d="M9 6h6a3 3 0 0 1 3 3v6M6 9v6a3 3 0 0 0 3 3h6"></path></symbol>
+    <!-- Dashboard -->
+    <symbol fill="none" id="i-dashboard" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><rect height="18" rx="2" width="18" x="3" y="3"></rect><path d="M3 9h18M11 9v12"></path></symbol>
+    <!-- Banco de dados -->
+    <symbol fill="none" id="i-database" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.65" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"></ellipse><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"></path></symbol>
+</svg>
