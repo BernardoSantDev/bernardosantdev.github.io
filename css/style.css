@@ -1,0 +1,397 @@
+:root {
+    color-scheme: dark;
+
+    /* Backgrounds */
+    --bg: #0a0a0a;
+    --surface: #121212;
+    --surface-2: #171717;
+    --art-bg: #101010;
+
+    /* Text colors */
+    --text: #f2f2f2;
+    --muted: #a6a6a6;
+    --subtle: #888888;
+
+    /* Borders */
+    --line: #2d2d2d;
+    --line-strong: #4d4d4d;
+
+    /* Buttons */
+    --inverse: #111111;
+    --button: #eeeeee;
+
+    /* Header */
+    --header: rgba(10, 10, 10, 0.94);
+
+    /* Typography */
+    --sans: Inter, system-ui, -apple-system,
+            BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+    --mono: 'JetBrains Mono', ui-monospace,
+            SFMono-Regular, Consolas, monospace;
+
+    /* Layout */
+    --max: 1160px;
+    --nav-h: 76px;
+}
+
+
+/*
+   02. RESET & GLOBAL STYLES
+*/
+
+*,*::before,*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--nav-h) + 24px);
+}
+
+body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+
+    font: 400 15px/1.65 var(--sans);
+
+    -webkit-font-smoothing: antialiased;
+}
+
+body,button,a {
+    transition:
+        background-color 0.2s,
+        color 0.2s,
+        border-color 0.2s;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    cursor: pointer;
+}
+
+h1,h2,h3,h4,p {
+    margin: 0;
+}
+
+h1,h2,h3,h4 {
+    line-height: 1.18;
+}
+
+p {
+    color: var(--muted);
+}
+
+button[hidden],article[hidden] {
+    display: none !important;
+}
+
+
+
+/* 
+   03. LIGHT THEME
+*/
+
+:root[data-theme="light"] {
+    color-scheme: light;
+
+    --bg: #fafafa;
+    --surface: #ffffff;
+    --surface-2: #f0f0f0;
+    --art-bg: #f1f1f1;
+
+    --text: #171717;
+    --muted: #555555;
+    --subtle: #666666;
+
+    --line: #dedede;
+    --line-strong: #b7b7b7;
+
+    --inverse: #ffffff;
+    --button: #171717;
+
+    --header: rgba(250, 250, 250, 0.95);
+}
+
+
+
+/*
+   04. TYPOGRAPHY
+*/
+
+.mono,
+.eyebrow,
+.micro,
+.date,
+.project-meta,
+.side-label,
+.section-index {
+    font-family: var(--mono);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.025em;
+}
+
+.micro,
+.date {
+    color: var(--subtle);
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+
+/*
+   05. CONTAINERS & SECTIONS
+*/
+
+.shell {
+    width: min(var(--max), calc(100% - 80px));
+    margin-inline: auto;
+}
+
+.section {
+    padding-block: 86px;
+    border-bottom: 1px solid var(--line);
+}
+
+.section-heading {
+    display: grid;
+    grid-template-columns: 68px 1fr;
+    gap: 18px;
+    align-items: start;
+    margin-bottom: 39px;
+}
+
+.section-index {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+
+    color: var(--subtle);
+    padding-top: 11px;
+}
+
+.index-line {
+    width: 30px;
+    height: 1px;
+    background: var(--line-strong);
+}
+
+.section-heading h2 {
+    font-weight: 700;
+    letter-spacing: -0.055em;
+    font-size: clamp(33px, 4.4vw, 49px);
+    line-height: 1.12;
+}
+
+.section-heading p {
+    margin-top: 8px;
+    line-height: 1.55;
+    font-size: 14px;
+}
+
+
+
+/*
+   06. REUSABLE COMPONENTS
+*/
+
+.icon {
+    width: 19px;
+    height: 19px;
+    flex: none;
+    vertical-align: middle;
+}
+
+.svg-defs {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    gap: 12px;
+    padding: 12px 17px;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    border-radius: 5px;
+    border: 1px solid transparent;
+
+    min-height: 46px;
+}
+
+.button-solid {
+    background: var(--button);
+    color: var(--inverse);
+}
+
+.button-solid:hover {
+    opacity: 0.85;
+}
+
+.button-outline {
+    border-color: var(--line-strong);
+    background: transparent;
+    color: var(--text);
+}
+
+.button-outline:hover {
+    background: var(--surface-2);
+    border-color: var(--muted);
+}
+
+.button .icon {
+    width: 16px;
+    height: 16px;
+}
+
+.icon-button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 38px;
+    height: 38px;
+
+    border: 1px solid var(--line);
+    border-radius: 5px;
+
+    background: var(--surface);
+    color: var(--text);
+}
+
+.icon-button:hover {
+    border-color: var(--line-strong);
+    background: var(--surface-2);
+}
+
+
+
+/*
+   07. ACCESSIBILITY
+*/
+
+button:focus-visible,
+a:focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 4px;
+}
+
+.skip-link {
+    position: fixed;
+    top: -100px;
+    left: 12px;
+    z-index: 100;
+
+    background: var(--button);
+    color: var(--inverse);
+
+    padding: 10px 14px;
+}
+
+.skip-link:focus {
+    top: 12px;
+}
+
+
+
+
+/*
+   08. GLOBAL RESPONSIVE STYLES
+*/
+
+@media (max-width: 1000px) {
+    :root {
+        --nav-h: 68px;
+    }
+
+    .shell {
+        width: calc(100% - 56px);
+    }
+
+    .section {
+        padding-block: 66px;
+    }
+}
+
+@media (max-width: 760px) {
+    :root {
+        --nav-h: 62px;
+    }
+
+    .shell {
+        width: calc(100% - 36px);
+    }
+
+    .section {
+        padding-block: 48px;
+    }
+
+    .section-heading {
+        grid-template-columns: 41px 1fr;
+        gap: 9px;
+        margin-bottom: 25px;
+    }
+
+    .section-index {
+        gap: 5px;
+        padding-top: 8px;
+    }
+
+    .index-line {
+        width: 13px;
+    }
+
+    .section-heading h2 {
+        font-size: 34px;
+    }
+
+    .section-heading p {
+        font-size: 13px;
+        margin-top: 6px;
+    }
+}
+
+@media (max-width: 370px) {
+    .shell {
+        width: calc(100% - 28px);
+    }
+}
+
+/* Respect user motion preferences */
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
