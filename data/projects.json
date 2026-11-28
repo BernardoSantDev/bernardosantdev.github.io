@@ -137,20 +137,20 @@
     "art": "art-03",
     "artLabel": "SPORTS ANALYTICS",
     "category": {
-      "pt": "Sports Analytics",
-      "en": "Sports analytics"
+      "pt": "Sports Analytics · Data Science",
+      "en": "Sports Analytics · Data Science"
     },
     "title": {
-      "pt": "NBA Player Props Analyzer",
-      "en": "NBA Player Props Analyzer"
+      "pt": "NBA Performance Analytics",
+      "en": "NBA Performance Analytics"
     },
     "description": {
-      "pt": "Aplicação interativa de análise de desempenho individual de jogadores da NBA, com dados da API da liga. Pipeline de coleta, tratamento, engenharia de atributos e visualização de tendências estatísticas.",
-      "en": "Interactive application for analyzing individual NBA player performance using league API data. A pipeline covering collection, cleaning, feature engineering and statistical trend visualization."
+      "pt": "Plataforma interativa de Sports Analytics e Data Science para análise de desempenho de jogadores da NBA. Integração de dados da ESPN e NBA API, limpeza, feature engineering, estatística descritiva, métricas avançadas, análise contextual e comparação entre atletas.",
+      "en": "Interactive Sports Analytics and Data Science platform for analyzing NBA player performance. ESPN and NBA API data integration, cleaning, feature engineering, descriptive statistics, advanced metrics, contextual analysis and player comparison."
     },
     "deliverable": {
-      "pt": "Entregável: aplicação interativa de análise estatística.",
-      "en": "Deliverable: interactive statistical analysis application."
+      "pt": "Entregável: dashboard interativo com consultas de frequência, indicadores de eficiência, comparação de jogadores e exportação CSV.",
+      "en": "Deliverable: interactive dashboard with frequency queries, efficiency metrics, player comparison and CSV export."
     },
     "technologies": [
       {
@@ -166,19 +166,25 @@
         "icon": "i-dashboard"
       },
       {
-        "name": "Matplotlib",
+        "name": "Altair",
         "icon": "i-chart"
       },
       {
         "name": "NBA API"
       },
       {
+        "name": "ESPN"
+      },
+      {
         "name": "Requests"
+      },
+      {
+        "name": "Pytest"
       }
     ],
     "links": [
       {
-        "url": "https://github.com/BernardoSantDev/AnaliseEsportivaNBA",
+        "url": "https://github.com/BernardoSantDev/NBA-Performance-Analytics",
         "label": {
           "pt": "Repositório",
           "en": "Repository"
@@ -186,13 +192,17 @@
         "icon": "i-github"
       },
       {
-        "url": "https://nba-props-analyzer-app.streamlit.app/",
+        "url": "https://nba-performance-analytics2.streamlit.app/",
         "label": {
           "pt": "Demonstração",
           "en": "Live demo"
         }
       }
-    ]
+    ],
+    "status": {
+      "pt": "Em desenvolvimento",
+      "en": "In development"
+    }
   },
   {
     "id": "04",
