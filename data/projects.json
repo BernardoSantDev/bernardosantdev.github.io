@@ -17,12 +17,12 @@
       "en": "Artificial Intelligence at ICH/UFJF"
     },
     "description": {
-      "pt": "Pesquisa de iniciação científica sobre o uso e as percepções da IA no Instituto de Ciências Humanas da UFJF. Tratamento de respostas, análise exploratória, indicadores e dashboards para apoiar discussões institucionais sobre o uso responsável da tecnologia.",
-      "en": "Undergraduate research on AI use and perceptions at UFJF’s Institute of Human Sciences. Data cleaning, exploratory analysis, indicators and dashboards to support institutional discussions on responsible AI use."
+      "pt": "Pesquisa de iniciação científica sobre o uso e as percepções da IA no ICH/UFJF. Tratamento de questionários, análise exploratória e indicadores sobre ensino, pesquisa e uso responsável da tecnologia.",
+      "en": "Undergraduate research on AI use and perceptions at ICH/UFJF. Survey preprocessing, exploratory analysis and indicators on teaching, research and responsible technology use."
     },
     "deliverable": {
-      "pt": "Entregáveis: análises, gráficos e visualizações para a pesquisa.",
-      "en": "Deliverables: analyses, charts and research visualizations."
+      "pt": "Notebooks e gráficos publicados; dashboard interativo em preparação.",
+      "en": "Published notebooks and charts; interactive dashboard in preparation."
     },
     "technologies": [
       {
@@ -59,7 +59,11 @@
         },
         "icon": "i-github"
       }
-    ]
+    ],
+    "status": {
+      "pt": "Pesquisa em andamento",
+      "en": "Research in progress"
+    }
   },
   {
     "id": "02",
@@ -75,20 +79,20 @@
       "en": "Data engineering"
     },
     "title": {
-      "pt": "EmpregosData",
-      "en": "EmpregosData"
+      "pt": "Observatório de Estágios",
+      "en": "Internship Observatory"
     },
     "description": {
-      "pt": "Pipeline para centralizar oportunidades de emprego e estágio de múltiplas plataformas. Integração, limpeza, padronização e deduplicação de registros para construir uma base de dados unificada.",
-      "en": "A pipeline to consolidate job and internship opportunities from multiple platforms. Data integration, cleaning, standardization and deduplication to build a unified dataset."
+      "pt": "Plataforma de coleta automatizada de estágios em Gupy, InfoJobs e Super Estágios. Padroniza, valida e deduplica anúncios para análise exploratória, indicadores e consulta de oportunidades por área ou curso.",
+      "en": "Platform that automatically gathers internship listings from Gupy, InfoJobs and Super Estágios. Standardizes, validates and deduplicates listings for exploratory analysis, indicators and searches by field or degree."
     },
     "deliverable": {
-      "pt": "Em andamento: evolução do pipeline e preparação para análises do mercado de trabalho.",
-      "en": "In progress: pipeline development and preparation for labor market analysis."
+      "pt": "Dashboard Flask interativo, filtros, API HTTP/JSON e testes automatizados. Hospedado no Render.",
+      "en": "Interactive Flask dashboard, filters, HTTP/JSON API and automated tests. Hosted on Render."
     },
     "status": {
-      "pt": "Em desenvolvimento",
-      "en": "In development"
+      "pt": "Concluído",
+      "en": "Completed"
     },
     "technologies": [
       {
@@ -106,15 +110,23 @@
         "name": "Requests"
       },
       {
-        "name": "Regex",
-        "icon": "i-code"
-      },
-      {
         "name": "ETL",
         "icon": "i-workflow"
       },
       {
-        "name": "Fuzzy Matching"
+        "name": "Flask",
+        "icon": "i-code"
+      },
+      {
+        "name": "Chart.js",
+        "icon": "i-chart"
+      },
+      {
+        "name": "GitHub Actions",
+        "icon": "i-github"
+      },
+      {
+        "name": "Render"
       }
     ],
     "links": [
@@ -125,6 +137,13 @@
           "en": "Repository"
         },
         "icon": "i-github"
+      },
+      {
+        "url": "https://observatorio-estagios-8qlq.onrender.com",
+        "label": {
+          "pt": "Demonstração",
+          "en": "Live demo"
+        }
       }
     ]
   },
@@ -342,7 +361,11 @@
           "en": "Watch video"
         }
       }
-    ]
+    ],
+    "status": {
+      "pt": "Concluído",
+      "en": "Completed"
+    }
   },
   {
     "id": "06",
