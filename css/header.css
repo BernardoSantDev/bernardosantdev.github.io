@@ -129,3 +129,9 @@
 main {
     padding-top: var(--nav-h);
 }
+
+
+/* O menu fica visível somente quando aberto em telas pequenas. */
+@media (max-width: 760px) {
+    .nav.is-open { display: flex; max-height: calc(100dvh - var(--nav-h)); overflow-y: auto; }
+}

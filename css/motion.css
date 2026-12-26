@@ -1,0 +1,8 @@
+/* Entrada suave sem impedir a leitura em caso de falhas. */
+@media (prefers-reduced-motion: no-preference) {
+    .reveal-on-scroll.revealed { animation: section-enter .38s ease-out both; }
+    @keyframes section-enter {
+        from { opacity: .65; transform: translateY(9px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+}

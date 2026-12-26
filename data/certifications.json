@@ -1,0 +1,64 @@
+[
+  {
+    "title": {
+      "pt": "Data Science",
+      "en": "Data Science"
+    },
+    "institution": "Codi Academy",
+    "period": {
+      "pt": "Fev. – Out. 2026",
+      "en": "Feb – Oct 2026"
+    },
+    "hours": 180,
+    "description": {
+      "pt": "Python, NumPy, Pandas, SQL, estatística, visualização, APIs, web scraping, regressão, classificação, clusterização e IA.",
+      "en": "Python, NumPy, Pandas, SQL, statistics, visualization, APIs, web scraping, regression, classification, clustering and AI."
+    },
+    "url": "https://codiacademy.com.br/tutor-certificados/?cert_hash=d9727ed930456699"
+  },
+  {
+    "title": {
+      "pt": "Machine Learning e Data Science com Python de A a Z",
+      "en": "Machine Learning and Data Science with Python A to Z"
+    },
+    "institution": "IA Expert Academy · Udemy",
+    "period": {
+      "pt": "Fev. – Abr. 2026",
+      "en": "Feb – Apr 2026"
+    },
+    "hours": 45.5,
+    "description": {
+      "pt": "Pré-processamento de dados e implementação de algoritmos de inteligência artificial com Python.",
+      "en": "Data preprocessing and implementation of artificial intelligence algorithms with Python."
+    },
+    "url": "https://www.udemy.com/certificate/UC-cf5db68c-c1ce-4544-b280-3e53c7bb13cd/"
+  },
+  {
+    "title": {
+      "pt": "Jornada Python",
+      "en": "Python Journey"
+    },
+    "institution": "Hashtag Treinamentos",
+    "period": {
+      "pt": "Mar. 2026",
+      "en": "Mar 2026"
+    },
+    "hours": 8,
+    "description": {
+      "pt": "Automação com RPA e web scraping, Pandas, criação de modelos de IA e desenvolvimento de sistemas e chatbots.",
+      "en": "RPA and web scraping, Pandas, AI model development, systems and chatbots."
+    }
+  },
+  {
+    "title": {
+      "pt": "Imersão Data Science",
+      "en": "Data Science Immersion"
+    },
+    "institution": "Codi Academy",
+    "period": {
+      "pt": "Fev. 2026",
+      "en": "Feb 2026"
+    },
+    "hours": 6
+  }
+]

@@ -1,99 +1,60 @@
-
-/* Importação dos módulos do portfólio */
-
+/* Inicialização dos módulos e atualização do conteúdo por idioma. */
 import { initNavigation } from './navigation.js';
 import { loadProjects, renderProjects } from './projects.js';
 import { initProjectFilters } from './filters.js';
 import { loadExperiences, renderExperiences } from './experiences.js';
 import { loadEducation, renderEducation } from './education.js';
+import { loadCertifications, renderCertifications, loadSkills, renderSkills } from './profile.js';
+import { initTheme, initLanguage } from './preferences.js';
+import { initMotion } from './motion.js';
 
-// Inicializa a navegação
 const updateNavigation = initNavigation();
+initTheme();
 
-/* Inicialização dos projetos */
+const sections = [
+    { load: loadProjects, render: renderProjects, selector: '#project-error' },
+    { load: loadExperiences, render: renderExperiences, selector: '#experiencias' },
+    { load: loadEducation, render: renderEducation, selector: '#education-content' },
+    { load: loadCertifications, render: renderCertifications, selector: '#certifications-content' },
+    { load: loadSkills, render: renderSkills, selector: '#skills-content' }
+];
+let filters;
+let language = 'pt';
 
-async function initProjects() {
-    try {
-        const projects = await loadProjects();
-
-        renderProjects(projects);
-
-        initProjectFilters(updateNavigation);
-
-    } catch (error) {
-        console.error(error);
-
-        const message = document.querySelector('#project-error');
-
-        message.textContent =
-            'Não foi possível carregar os projetos. Execute o site com o Live Server.';
-
-        message.hidden = false;
+function renderAll(nextLanguage) {
+    language = nextLanguage;
+    for (const section of sections) {
+        if (section.data) {
+            section.render(section.data, language);
+        } else if (section.error) {
+            const target = document.querySelector(section.selector);
+            if (section.selector === '#project-error') {
+                target.hidden = false;
+                target.textContent = language === 'en' ? 'Could not load projects.' : 'Não foi possível carregar os projetos.';
+            } else {
+                const message = document.createElement('p');
+                message.setAttribute('role', 'alert');
+                message.textContent = language === 'en' ? 'Could not load this section.' : 'Não foi possível carregar esta seção.';
+                target.replaceChildren(message);
+            }
+        }
     }
-}
-
-/* Inicialização das experiências */
-
-async function initExperiences() {
-    try {
-        const experiences = await loadExperiences();
-
-        renderExperiences(experiences);
-
-    } catch (error) {
-        showSectionError(
-            '#experiencias',
-            'Não foi possível carregar as experiências.',
-            error
-        );
+    if (sections[0].data) {
+        filters ??= initProjectFilters(updateNavigation);
+        filters.setLanguage(language);
+        filters.refresh();
     }
-}
-
-/* Inicialização da formação acadêmica */
-
-async function initEducation() {
-    try {
-        const education = await loadEducation();
-
-        renderEducation(education);
-
-    } catch (error) {
-        showSectionError(
-            '#formacao',
-            'Não foi possível carregar a formação acadêmica.',
-            error
-        );
-    }
-}
-
-/* Tratamento de erros das seções */
-
-function showSectionError(selector, text, error) {
-    console.error(error);
-
-    const section = document.querySelector(selector);
-    const message = document.createElement('p');
-
-    message.textContent = text;
-    message.setAttribute('role', 'alert');
-
-    section.append(message);
-}
-
-/* Inicialização geral do portfólio */
-
-async function init() {
-
-    // Carrega os módulos de forma independente
-    await Promise.all([
-        initProjects(),
-        initExperiences(),
-        initEducation()
-    ]);
-
-    // Atualiza a navegação após a montagem das seções
     updateNavigation();
 }
 
-// Executa a inicialização
+async function init() {
+    await Promise.all(sections.map(async section => {
+        try { section.data = await section.load(); }
+        catch (error) { section.error = true; console.error(error); }
+    }));
+    renderAll(language);
+    await initLanguage(renderAll);
+    initMotion();
+}
+
 init();

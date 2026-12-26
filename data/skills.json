@@ -1,0 +1,305 @@
+{
+  "hard": [
+    {
+      "title": {
+        "pt": "Linguagens de programação",
+        "en": "Programming languages"
+      },
+      "icon": "i-code",
+      "skills": [
+        "Python",
+        "SQL",
+        "JavaScript",
+        "HTML5",
+        "CSS3"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Ciência e análise de dados",
+        "en": "Data science & analytics"
+      },
+      "icon": "i-chart",
+      "skills": [
+        "Pandas",
+        "NumPy",
+        "EDA",
+        {
+          "pt": "Estatística descritiva",
+          "en": "Descriptive statistics"
+        },
+        "Data Cleaning",
+        "Data Wrangling",
+        "Feature Engineering",
+        "Data Storytelling"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Machine Learning e IA",
+        "en": "Machine Learning & AI"
+      },
+      "icon": "i-brain",
+      "skills": [
+        "Machine Learning",
+        {
+          "pt": "Regressão linear",
+          "en": "Linear regression"
+        },
+        {
+          "pt": "Classificação",
+          "en": "Classification"
+        },
+        {
+          "pt": "Clusterização",
+          "en": "Clustering"
+        },
+        "NLP",
+        {
+          "pt": "IA generativa",
+          "en": "Generative AI"
+        },
+        "Scikit-learn"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Engenharia e coleta de dados",
+        "en": "Data engineering & extraction"
+      },
+      "icon": "i-workflow",
+      "skills": [
+        "ETL",
+        "Web Scraping",
+        "REST APIs",
+        "BeautifulSoup",
+        "Requests",
+        "Regex",
+        "Data Quality",
+        "Data Integration",
+        {
+          "pt": "Deduplicação",
+          "en": "Deduplication"
+        },
+        "Fuzzy Matching",
+        "JSON",
+        "CSV"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Visualização e BI",
+        "en": "Visualization & BI"
+      },
+      "icon": "i-dashboard",
+      "skills": [
+        "Matplotlib",
+        "Seaborn",
+        "Plotly",
+        "Altair",
+        "Chart.js",
+        "Streamlit",
+        "Microsoft Excel",
+        "Power BI",
+        "Dashboards",
+        "KPIs"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Bancos de dados",
+        "en": "Databases"
+      },
+      "icon": "i-database",
+      "skills": [
+        "MySQL"
+      ]
+    },
+    {
+      "title": {
+        "pt": "Ferramentas e ambientes",
+        "en": "Tools & environments"
+      },
+      "icon": "i-terminal",
+      "skills": [
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Jupyter Notebook",
+        "Google Colab",
+        "Node.js",
+        "Flask",
+        "Streamlit Cloud",
+        "GitHub Pages",
+        "GitHub Actions",
+        "Render"
+      ]
+    },
+    {
+      "title": {
+        "pt": "IA e automação aplicada",
+        "en": "Applied AI & automation"
+      },
+      "icon": "i-brain",
+      "skills": [
+        "OpenAI API",
+        "IBM Watson",
+        "Pillow (PIL)",
+        "FFmpeg",
+        "RPA",
+        {
+          "pt": "Automação de processos",
+          "en": "Process automation"
+        },
+        {
+          "pt": "Desenvolvimento de chatbots",
+          "en": "Chatbot development"
+        }
+      ]
+    }
+  ],
+  "soft": [
+    {
+      "title": {
+        "pt": "Liderança e gestão",
+        "en": "Leadership & management"
+      },
+      "icon": "i-users",
+      "skills": [
+        {
+          "pt": "Liderança",
+          "en": "Leadership"
+        },
+        {
+          "pt": "Gestão de pessoas",
+          "en": "People management"
+        },
+        {
+          "pt": "Gestão de projetos",
+          "en": "Project management"
+        },
+        {
+          "pt": "Planejamento estratégico",
+          "en": "Strategic planning"
+        },
+        {
+          "pt": "Tomada de decisões",
+          "en": "Decision-making"
+        },
+        {
+          "pt": "Negociação",
+          "en": "Negotiation"
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "Competências analíticas",
+        "en": "Analytical skills"
+      },
+      "icon": "i-chart",
+      "skills": [
+        {
+          "pt": "Pensamento analítico",
+          "en": "Analytical thinking"
+        },
+        {
+          "pt": "Pensamento crítico",
+          "en": "Critical thinking"
+        },
+        {
+          "pt": "Resolução de problemas",
+          "en": "Problem-solving"
+        },
+        {
+          "pt": "Raciocínio lógico",
+          "en": "Logical reasoning"
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "Comunicação e relacionamento",
+        "en": "Communication & collaboration"
+      },
+      "icon": "i-users",
+      "skills": [
+        {
+          "pt": "Comunicação",
+          "en": "Communication"
+        },
+        {
+          "pt": "Trabalho em equipe",
+          "en": "Teamwork"
+        },
+        {
+          "pt": "Comunicação interpessoal",
+          "en": "Interpersonal communication"
+        }
+      ]
+    },
+    {
+      "title": {
+        "pt": "Desenvolvimento profissional",
+        "en": "Professional development"
+      },
+      "icon": "i-workflow",
+      "skills": [
+        {
+          "pt": "Proatividade",
+          "en": "Proactivity"
+        },
+        {
+          "pt": "Organização",
+          "en": "Organization"
+        },
+        {
+          "pt": "Adaptabilidade",
+          "en": "Adaptability"
+        },
+        {
+          "pt": "Aprendizado contínuo",
+          "en": "Continuous learning"
+        },
+        {
+          "pt": "Gestão do tempo",
+          "en": "Time management"
+        },
+        {
+          "pt": "Responsabilidade",
+          "en": "Responsibility"
+        },
+        {
+          "pt": "Autonomia",
+          "en": "Autonomy"
+        },
+        {
+          "pt": "Comprometimento",
+          "en": "Commitment"
+        }
+      ]
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "pt": "Português",
+        "en": "Portuguese"
+      },
+      "level": {
+        "pt": "Nativo",
+        "en": "Native"
+      }
+    },
+    {
+      "name": {
+        "pt": "Inglês",
+        "en": "English"
+      },
+      "level": {
+        "pt": "Avançado (C1)",
+        "en": "Advanced (C1)"
+      }
+    }
+  ]
+}

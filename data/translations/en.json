@@ -24,7 +24,7 @@
   "indicators.experience-roles": "Experience roles",
   "sobre.about-me": "About me",
   "sobre.curiosity-data-and-problem-solving": "Curiosity, data and problem-solving.",
-  "sobre.i-am-a-computer-science-student-at-the": "I am a Computer Science student at the Federal University of Juiz de Fora (UFJF), with an interest in Data Science, Data Analytics, Machine Learning and Artificial Intelligence.",
+  "sobre.i-am-a-computer-science-student-at-the": "I study Computer Science and Exact Sciences at UFJF and work as an undergraduate research fellow, focusing on Data Science, Data Analytics, Machine Learning and Artificial Intelligence.",
   "sobre.i-aim-to-transform-data-into-meaningfu": "I aim to transform data into meaningful information, using technology, analytical thinking and programming to solve real-world problems and support decision-making.",
   "sobre.alongside-my-academic-and-technical-jo": "Alongside my academic and technical journey, I have developed experience in leadership, team management and project planning through my work at UFJF’s ICE Athletic Association, where I have held coordination, sports director and president roles.",
   "sobre.i-am-committed-to-continuous-learning-": "I am committed to continuous learning, improving my technical skills and developing solutions that connect data, technology and strategy.",
@@ -42,5 +42,15 @@
   "experiencias.title": "Experience",
   "formacao.title": "Education",
   "skills.title": "Skills & technologies",
-  "contato.title": "Contact"
+  "contato.title": "Contact",
+  "accessibility.skip": "Skip to content",
+  "accessibility.top": "Back to top",
+  "header.close-menu": "Close menu",
+  "skills.subtitle": "Tools, methods and skills I apply in projects and research.",
+  "contact.subtitle": "Let’s talk about data, technology and new opportunities.",
+  "contact.heading": "Let’s work together.",
+  "contact.description": "Open to internship, research and project opportunities in Data Science, Analytics, Machine Learning and AI.",
+  "contact.email": "Send email",
+  "footer.source": "Source code",
+  "inicio.ai": "Artificial Intelligence"
 }

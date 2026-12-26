@@ -24,7 +24,7 @@
   "indicators.experience-roles": "Experiências",
   "sobre.about-me": "Sobre mim",
   "sobre.curiosity-data-and-problem-solving": "Curiosidade, dados e resolução de problemas.",
-  "sobre.i-am-a-computer-science-student-at-the": "Sou estudante de Ciência da Computação na Universidade Federal de Juiz de Fora (UFJF), com interesse em Ciência de Dados, Análise de Dados, Machine Learning e Inteligência Artificial.",
+  "sobre.i-am-a-computer-science-student-at-the": "Sou estudante de Ciência da Computação e Ciências Exatas na UFJF e bolsista de iniciação científica, com foco em Ciência de Dados, Análise de Dados, Machine Learning e Inteligência Artificial.",
   "sobre.i-aim-to-transform-data-into-meaningfu": "Busco transformar dados em informações relevantes, utilizando tecnologia, pensamento analítico e programação para solucionar problemas reais e contribuir para a tomada de decisões.",
   "sobre.alongside-my-academic-and-technical-jo": "Além da minha trajetória acadêmica e técnica, possuo experiência em liderança, gestão de equipes e planejamento de projetos, desenvolvida durante minha atuação na Atlética ICE da UFJF, onde exerci funções de coordenação, direção esportiva e presidência.",
   "sobre.i-am-committed-to-continuous-learning-": "Estou em constante aprendizado, buscando aprimorar minhas competências técnicas e desenvolver soluções que conectem dados, tecnologia e estratégia.",
@@ -42,5 +42,15 @@
   "experiencias.title": "Experiências",
   "formacao.title": "Formação acadêmica",
   "skills.title": "Skills & tecnologias",
-  "contato.title": "Contato"
+  "contato.title": "Contato",
+  "accessibility.skip": "Ir para o conteúdo",
+  "accessibility.top": "Voltar ao topo",
+  "header.close-menu": "Fechar menu",
+  "skills.subtitle": "Ferramentas, métodos e competências que aplico em projetos e pesquisa.",
+  "contact.subtitle": "Vamos conversar sobre dados, tecnologia e novas oportunidades.",
+  "contact.heading": "Vamos trabalhar juntos.",
+  "contact.description": "Aberto a oportunidades de estágio, pesquisa e projetos em Ciência de Dados, Analytics, Machine Learning e IA.",
+  "contact.email": "Enviar e-mail",
+  "footer.source": "Código-fonte",
+  "inicio.ai": "Inteligência Artificial"
 }

@@ -1,0 +1,64 @@
+/* Formação complementar, competências, idiomas e contato. */
+.subsection { margin-top: 42px; }
+.subsection-title {
+    font-size: 23px;
+    font-weight: 650;
+    letter-spacing: -.04em;
+    margin: 0 0 15px;
+}
+.subsection > .micro { margin: -6px 0 17px; }
+.certificate-grid, .skill-grid, .languages-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+.certificate-card, .skill-card, .language-card {
+    border: 1px solid var(--line);
+    border-radius: 7px;
+    background: var(--surface);
+    padding: 22px;
+    min-width: 0;
+}
+.certificate-card { display: flex; flex-direction: column; gap: 9px; }
+.certificate-meta { display: flex; align-items: center; justify-content: space-between; gap: 10px; color: var(--subtle); }
+.certificate-card h4 { font-size: 19px; letter-spacing: -.035em; }
+.certificate-card p { font-size: 13px; }
+.certificate-card .certificate-org { color: var(--text); font-weight: 500; }
+.certificate-card .link-arrow { margin-top: auto; padding-top: 10px; align-self: flex-start; }
+.skill-grid + .subsection-title { margin-top: 35px; }
+.skill-card h4 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 15px;
+    letter-spacing: -.02em;
+}
+.skill-card h4 .icon { color: var(--subtle); }
+.skill-card .chips { margin-bottom: 0; }
+.language-card { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.language-card span { color: var(--muted); }
+.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(25px, 6vw, 90px); }
+.contact-copy h3 { font-size: clamp(27px, 4vw, 43px); line-height: 1.1; letter-spacing: -.055em; }
+.contact-copy p { margin-top: 16px; max-width: 420px; font-size: 15px; }
+.contact-actions { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 24px; }
+.contact-links { display: grid; align-content: start; }
+.contact-links a { display: flex; align-items: center; gap: 14px; padding: 15px 12px; border-bottom: 1px solid var(--line); min-width: 0; }
+.contact-links a:first-child { border-top: 1px solid var(--line); }
+.contact-links a:hover { background: var(--surface); }
+.contact-links a > span { flex: 1; min-width: 0; }
+.contact-links strong, .contact-links small { display: block; overflow-wrap: anywhere; }
+.contact-links strong { color: var(--text); font-size: 13px; }
+.contact-links small { color: var(--muted); font: 11px var(--mono); margin-top: 3px; }
+.contact-links a > .icon:last-child { color: var(--subtle); width: 15px; }
+.site-footer { padding: 22px 0; }
+.footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.footer-inner p { font-size: 12px; }
+.back-to-top { position: fixed; right: 20px; bottom: 20px; z-index: 15; box-shadow: 0 4px 18px #0002; }
+.back-to-top .icon { transform: rotate(180deg); }
+@media (max-width: 760px) {
+    .certificate-grid, .skill-grid, .languages-grid, .contact-grid { grid-template-columns: 1fr; gap: 12px; }
+    .certificate-card, .skill-card, .language-card { padding: 17px; }
+    .subsection { margin-top: 30px; }
+    .contact-grid { gap: 27px; }
+    .back-to-top { right: 12px; bottom: 12px; }
+}

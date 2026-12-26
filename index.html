@@ -14,6 +14,9 @@
     <meta property="og:title" content="Bernardo Sant' Ana | Data Science & Analytics">
     <meta property="og:description" content="Transformando dados em conhecimento e soluções.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://bernardosantdev.github.io/">
+    <link rel="canonical" href="https://bernardosantdev.github.io/">
+    <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
 
     <!-- Título da página -->
     <title>Bernardo Sant' Ana | Data Science &amp; Analytics</title>
@@ -23,6 +26,9 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 
+    <!-- Aplica o tema salvo antes da primeira renderização -->
+    <script>try { if (localStorage.getItem("portfolio-theme") === "light") document.documentElement.dataset.theme = "light"; } catch {} </script>
+
     <!-- Importação da folha de estilos CSS -->
     <link rel="stylesheet" href="css/style.css">
 
@@ -31,7 +37,7 @@
 </head>
 <body>
     <!-- Link de acessibilidade para o conteúdo principal -->
-    <a class="skip-link" href="#main">Ir para o conteúdo</a>
+    <a class="skip-link" href="#main" data-i18n="accessibility.skip">Ir para o conteúdo</a>
 
     <!-- Menu de navegação -->
     <header class="site-header">
@@ -121,8 +127,8 @@
                         <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-arrow"></use></svg>
                     </a>
 
-                    <!-- Botão para baixar o currículo (arquivo será adicionado na etapa 14) -->
-                    <a class="button button-outline cv-download" href="assets/curriculo.pdf" download="CURRICULOBERNARDOSANTANA.pdf">
+                    <!-- Currículo público atualizado em PDF -->
+                    <a class="button button-outline cv-download" href="assets/curriculo.pdf" download="Bernardo_Sant_Ana_Curriculo.pdf">
                         <svg class="icon" aria-hidden="true" focusable="false"><use href="assets/icons/sprite.svg#i-download"></use></svg>
                         <span data-i18n="inicio.download-r-sum">Baixar currículo</span>
                     </a>
@@ -185,7 +191,7 @@
                     </div>
                     <div>
                         <span class="mono">04</span>
-                        <span>Artificial Intelligence</span>
+                        <span data-i18n="inicio.ai">Inteligência Artificial</span>
                         <span class="visual-dot"></span>
                     </div>
                 </div>
@@ -248,7 +254,7 @@
             </div>
             <div class="about-grid">
                 <div class="about-copy">
-                    <p data-i18n="sobre.i-am-a-computer-science-student-at-the">Sou estudante de Ciência da Computação na Universidade Federal de Juiz de Fora (UFJF), com interesse em Ciência de Dados, Análise de Dados, Machine Learning e Inteligência Artificial.</p>
+                    <p data-i18n="sobre.i-am-a-computer-science-student-at-the">Sou estudante de Ciência da Computação e Ciências Exatas na UFJF e bolsista de iniciação científica, com foco em Ciência de Dados, Análise de Dados, Machine Learning e Inteligência Artificial.</p>
                     <p data-i18n="sobre.i-aim-to-transform-data-into-meaningfu">Busco transformar dados em informações relevantes, utilizando tecnologia, pensamento analítico e programação para solucionar problemas reais e contribuir para a tomada de decisões.</p>
                     <p data-i18n="sobre.alongside-my-academic-and-technical-jo">Além da minha trajetória acadêmica e técnica, possuo experiência em liderança, gestão de equipes e planejamento de projetos, desenvolvida durante minha atuação na Atlética ICE da UFJF, onde exerci funções de coordenação, direção esportiva e presidência.</p>
                     <p data-i18n="sobre.i-am-committed-to-continuous-learning-">Estou em constante aprendizado, buscando aprimorar minhas competências técnicas e desenvolver soluções que conectem dados, tecnologia e estratégia.</p>
@@ -331,24 +337,56 @@
 
         <!-- Formação acadêmica e certificações -->
         <section id="formacao" class="shell section">
-            <h2 data-i18n="formacao.title">Formação acadêmica</h2>
+            <div id="education-content"><h2 data-i18n="formacao.title">Formação acadêmica</h2></div>
+            <div id="certifications-content" class="subsection"></div>
         </section>
 
         <!-- Competências técnicas, comportamentais e idiomas -->
         <section id="skills" class="shell section">
-            <h2 data-i18n="skills.title">Skills &amp; tecnologias</h2>
+            <div class="section-heading">
+                <div class="section-index"><span>05</span><span class="index-line"></span></div>
+                <div><h2 data-i18n="skills.title">Skills &amp; tecnologias</h2>
+                <p data-i18n="skills.subtitle">Ferramentas, métodos e competências que aplico em projetos e pesquisa.</p></div>
+            </div>
+            <div id="skills-content"></div>
         </section>
 
         <!-- Contato e redes sociais -->
         <section id="contato" class="shell section contact-section">
-            <h2 data-i18n="contato.title">Contato</h2>
+            <div class="section-heading">
+                <div class="section-index"><span>06</span><span class="index-line"></span></div>
+                <div><h2 data-i18n="contato.title">Contato</h2><p data-i18n="contact.subtitle">Vamos conversar sobre dados, tecnologia e novas oportunidades.</p></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-copy">
+                    <h3 data-i18n="contact.heading">Vamos trabalhar juntos.</h3>
+                    <p data-i18n="contact.description">Aberto a oportunidades de estágio, pesquisa e projetos em Ciência de Dados, Analytics, Machine Learning e IA.</p>
+                    <div class="contact-actions">
+                        <a class="button button-solid" href="mailto:bernardossjf@gmail.com"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"></use></svg><span data-i18n="contact.email">Enviar e-mail</span></a>
+                        <a class="button button-outline" href="assets/curriculo.pdf" download="Bernardo_Sant_Ana_Curriculo.pdf"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-download"></use></svg><span data-i18n="inicio.download-r-sum">Baixar currículo</span></a>
+                    </div>
+                </div>
+                <div class="contact-links">
+                    <a href="mailto:bernardossjf@gmail.com"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-mail"></use></svg><span><strong>E-mail</strong><small>bernardossjf@gmail.com</small></span><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow"></use></svg></a>
+                    <a href="https://github.com/BernardoSantDev" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-github"></use></svg><span><strong>GitHub</strong><small>BernardoSantDev</small></span><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow"></use></svg></a>
+                    <a href="https://www.linkedin.com/in/bernardossantana/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-linkedin"></use></svg><span><strong>LinkedIn</strong><small>bernardossantana</small></span><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow"></use></svg></a>
+                </div>
+            </div>
         </section>
 
     </main>
 
     <!-- Rodapé -->
     <footer class="site-footer">
-        <p>&copy; 2026 Bernardo Sant' Ana</p>
+        <div class="shell footer-inner">
+            <p>&copy; 2026 Bernardo Sant' Ana</p>
+            <a class="link-arrow" href="https://github.com/BernardoSantDev/bernardosantdev.github.io" target="_blank" rel="noopener noreferrer"><span data-i18n="footer.source">Código-fonte</span><svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-arrow"></use></svg></a>
+        </div>
     </footer>
+    <!-- Atalho acessível para retornar ao início -->
+    <button id="back-to-top" class="icon-button back-to-top" type="button" hidden aria-label="Voltar ao topo" title="Voltar ao topo" data-i18n-label="accessibility.top">
+        <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#i-down"></use></svg>
+    </button>
 </body>
 </html>
+

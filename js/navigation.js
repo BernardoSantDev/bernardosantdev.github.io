@@ -12,7 +12,9 @@ export function initNavigation() {
     function setMenu(open) {
         menuToggle.setAttribute('aria-expanded', String(open));
         navigation.classList.toggle('is-open', open);
-        menuToggle.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
+        const en = document.documentElement.lang === 'en';
+        menuToggle.setAttribute('aria-label', open ? (en ? 'Close menu' : 'Fechar menu') : (en ? 'Open menu' : 'Abrir menu'));
+        menuToggle.dataset.i18nLabel = open ? 'header.close-menu' : 'header.open-menu';
     }
 
     // Alterna entre abrir e fechar o menu
@@ -120,3 +122,4 @@ export function initNavigation() {
     updateActiveNavigation();
     return updateActiveNavigation;
 }
+

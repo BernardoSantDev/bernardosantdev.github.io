@@ -30,8 +30,9 @@ function createCard(project, total, language) {
 
     const [artId, artLabel] = card.querySelectorAll('.art-top span');
     artId.textContent = `BS / ${project.id}`;
-    artLabel.textContent = project.artLabel;
+    artLabel.textContent = translate(project.category, language);
     card.querySelector('.project-art use').setAttribute('href', `${illustrations}#${project.art}`);
+    card.querySelector('.art-bottom span:first-child').textContent = language === 'en' ? 'PROJECT ARCHIVE' : 'ARQUIVO DE PROJETOS';
     card.querySelector('.art-bottom span:last-child').textContent = `${project.id} / ${String(total).padStart(2, '0')}`;
 
     card.querySelector('.project-category').textContent = translate(project.category, language);
@@ -95,3 +96,4 @@ export async function loadProjects() {
     if (!Array.isArray(projects)) throw new Error('Formato inválido da base de projetos.');
     return projects;
 }
+
