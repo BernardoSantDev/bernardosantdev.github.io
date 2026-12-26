@@ -1,12 +1,12 @@
 /* Inicialização dos módulos e atualização do conteúdo por idioma. */
-import { initNavigation } from './navigation.js';
-import { loadProjects, renderProjects } from './projects.js';
+import { initNavigation } from './navigation.js?v=20261226';
+import { loadProjects, renderProjects } from './projects.js?v=20261226';
 import { initProjectFilters } from './filters.js';
-import { loadExperiences, renderExperiences } from './experiences.js';
+import { loadExperiences, renderExperiences } from './experiences.js?v=20261226';
 import { loadEducation, renderEducation } from './education.js';
-import { loadCertifications, renderCertifications, loadSkills, renderSkills } from './profile.js';
-import { initTheme, initLanguage } from './preferences.js';
-import { initMotion } from './motion.js';
+import { loadCertifications, renderCertifications, loadSkills, renderSkills } from './profile.js?v=20261226';
+import { initTheme, initLanguage } from './preferences.js?v=20261226';
+import { initMotion } from './motion.js?v=20261226';
 
 const updateNavigation = initNavigation();
 initTheme();

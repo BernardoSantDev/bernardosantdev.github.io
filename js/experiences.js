@@ -278,7 +278,7 @@ export function renderExperiences(data, language = 'pt') {
 
 export async function loadExperiences() {
     const response = await fetch(
-        new URL('../data/experiences.json', import.meta.url)
+        new URL('../data/experiences.json?v=20261226', import.meta.url)
     );
 
     if (!response.ok) {
@@ -295,3 +295,4 @@ export async function loadExperiences() {
 
     return data;
 }
+

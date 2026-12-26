@@ -34,7 +34,7 @@ export function externalLink(url, label, className) {
 }
 
 export async function loadJSON(path) {
-    const response = await fetch(new URL('../data/' + path, import.meta.url));
+    const response = await fetch(new URL('../data/' + path + '?v=20261226', import.meta.url));
     if (!response.ok) throw new Error('Falha ao carregar ' + path + ': ' + response.status);
     return response.json();
 }

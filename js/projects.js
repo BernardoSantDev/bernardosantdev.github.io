@@ -90,7 +90,7 @@ export function renderProjects(projects, language = 'pt') {
 
 // Carrega a base de dados local; os filtros serão implementados na etapa 08.
 export async function loadProjects() {
-    const response = await fetch(new URL('../data/projects.json', import.meta.url));
+    const response = await fetch(new URL('../data/projects.json?v=20261226', import.meta.url));
     if (!response.ok) throw new Error(`Falha ao carregar os projetos: ${response.status}`);
     const projects = await response.json();
     if (!Array.isArray(projects)) throw new Error('Formato inválido da base de projetos.');

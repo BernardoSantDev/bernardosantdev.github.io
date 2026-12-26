@@ -1,5 +1,5 @@
 /* Cursos, competências e idiomas: conteúdo separado da apresentação. */
-import { createIcon, element, translate, loadJSON, externalLink } from './utils.js';
+import { createIcon, element, translate, loadJSON, externalLink } from './utils.js?v=20261226';
 
 export function renderCertifications(courses, language) {
     const target = document.querySelector('#certifications-content');

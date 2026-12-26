@@ -85,9 +85,9 @@ class PortfolioTests(unittest.TestCase):
     def test_imports(self):
         for file in (ROOT / 'js').glob('*.js'):
             for ref in re.findall(r"from\s+['\"]([^'\"]+)['\"]", file.read_text()):
-                self.assertTrue((file.parent / ref).is_file(), ref)
+                self.assertTrue((file.parent / urlparse(ref).path).is_file(), ref)
         for ref in re.findall(r'@import url\("([^"]+)"\)', (ROOT / 'css/style.css').read_text()):
-            self.assertTrue((ROOT / 'css' / ref).is_file(), ref)
+            self.assertTrue((ROOT / 'css' / urlparse(ref).path).is_file(), ref)
     def test_curriculum(self):
         self.assertTrue((ROOT / 'assets/curriculo.pdf').read_bytes().startswith(b'%PDF'))
 

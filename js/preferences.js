@@ -1,5 +1,5 @@
 /* Preferências do visitante, com armazenamento opcional. */
-import { loadJSON } from './utils.js';
+import { loadJSON } from './utils.js?v=20261226';
 
 function readPreference(key) {
     try { return localStorage.getItem(key); } catch { return null; }
